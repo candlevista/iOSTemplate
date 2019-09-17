@@ -1,0 +1,33 @@
+//
+//  PrefixHeader.pch
+//  Tutoring
+//
+//  Created by ClariS on 2019/1/27.
+//  Copyright © 2019年 ClariS. All rights reserved.
+//
+
+#ifndef PrefixHeader_pch
+#define PrefixHeader_pch
+
+#ifdef __OBJC__
+
+#import <ReactiveCocoa/ReactiveCocoa.h>
+#ifdef weakify
+#undef weakify
+#endif
+#ifdef strongify
+#undef strongify
+#endif
+#import <YYKit/YYKit.h>
+#import <Masonry/Masonry.h>
+#import "UIColor+TGColor.h"
+#import "TGUtilsMarco.h"
+#import "TGEnum.h"
+#import "TGBlock.h"
+#import "TGNotificationKey.h"
+#import "RSHUD.h"
+#import "RSUtilsMethod.h"
+
+#endif
+
+#endif /* PrefixHeader_pch */
