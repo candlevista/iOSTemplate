@@ -56,6 +56,7 @@
 /* Begin PBXFileReference section */
 		364D66BB2B48E7A6BAA80516 /* Pods-Tutoring.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Tutoring.debug.xcconfig"; path = "Target Support Files/Pods-Tutoring/Pods-Tutoring.debug.xcconfig"; sourceTree = "<group>"; };
 		443A26BF1F0B0F45093B996F /* Pods-Tutoring.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Tutoring.release.xcconfig"; path = "Target Support Files/Pods-Tutoring/Pods-Tutoring.release.xcconfig"; sourceTree = "<group>"; };
+		45D89D3D5E8EF7D2295EC39C /* Pods-Tutoring.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Tutoring.release.xcconfig"; path = "Pods/Target Support Files/Pods-Tutoring/Pods-Tutoring.release.xcconfig"; sourceTree = "<group>"; };
 		4F235D16233D228A00B8CE45 /* JFBaseRequest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JFBaseRequest.m; sourceTree = "<group>"; };
 		4F235D17233D228A00B8CE45 /* JFBaseRequest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JFBaseRequest.h; sourceTree = "<group>"; };
 		4F235D18233D228B00B8CE45 /* JFBatchRequest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JFBatchRequest.h; sourceTree = "<group>"; };
@@ -360,6 +361,7 @@
 			children = (
 				364D66BB2B48E7A6BAA80516 /* Pods-Tutoring.debug.xcconfig */,
 				443A26BF1F0B0F45093B996F /* Pods-Tutoring.release.xcconfig */,
+				45D89D3D5E8EF7D2295EC39C /* Pods-Tutoring.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -376,6 +378,7 @@
 				4FD2BE4D21FCD289004DAF46 /* Frameworks */,
 				4FD2BE4E21FCD289004DAF46 /* Resources */,
 				9DC09FB5F2A768FE89FC21B0 /* [CP] Embed Pods Frameworks */,
+				A94994424B8029E2DF2C49DA /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -511,7 +514,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n";
 			showEnvVarsInLog = 0;
 		};
 		9DC09FB5F2A768FE89FC21B0 /* [CP] Embed Pods Frameworks */ = {
@@ -551,7 +554,26 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Tutoring/Pods-Tutoring-frameworks.sh\"\n";
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Tutoring/Pods-Tutoring-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A94994424B8029E2DF2C49DA /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Tutoring/Pods-Tutoring-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -750,7 +772,6 @@
 		};
 		4FD2BE7D21FCD28B004DAF46 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 364D66BB2B48E7A6BAA80516 /* Pods-Tutoring.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
@@ -770,7 +791,7 @@
 		};
 		4FD2BE7E21FCD28B004DAF46 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 443A26BF1F0B0F45093B996F /* Pods-Tutoring.release.xcconfig */;
+			baseConfigurationReference = 45D89D3D5E8EF7D2295EC39C /* Pods-Tutoring.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
