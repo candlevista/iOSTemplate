@@ -33,6 +33,7 @@
 		4FEC4D5B2211216D005D7F32 /* TGBaseCollectionAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 4FEC4D562211216C005D7F32 /* TGBaseCollectionAdapter.m */; };
 		4FEC4D5C2211216D005D7F32 /* TGPageModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 4FEC4D592211216D005D7F32 /* TGPageModel.m */; };
 		4FEC4D602211226C005D7F32 /* TGEmptyView.m in Sources */ = {isa = PBXBuildFile; fileRef = 4FEC4D5F2211226C005D7F32 /* TGEmptyView.m */; };
+		60273892237D0253009CBF88 /* NSObject+Throttle.m in Sources */ = {isa = PBXBuildFile; fileRef = 60273890237D0253009CBF88 /* NSObject+Throttle.m */; };
 		BC60BCE86E903DEE7E4BCFBB /* Pods_Tutoring.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BF9FDE95D1B611C76AB7AC1F /* Pods_Tutoring.framework */; };
 /* End PBXBuildFile section */
 
@@ -116,6 +117,8 @@
 		4FEC4D61221123B9005D7F32 /* TGBlock.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TGBlock.h; sourceTree = "<group>"; };
 		4FEC4D62221123C7005D7F32 /* TGNotificationKey.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TGNotificationKey.h; sourceTree = "<group>"; };
 		4FEC4D6322112414005D7F32 /* TGThirdPartyKey.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TGThirdPartyKey.h; sourceTree = "<group>"; };
+		60273890237D0253009CBF88 /* NSObject+Throttle.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSObject+Throttle.m"; sourceTree = "<group>"; };
+		60273891237D0253009CBF88 /* NSObject+Throttle.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSObject+Throttle.h"; sourceTree = "<group>"; };
 		BF9FDE95D1B611C76AB7AC1F /* Pods_Tutoring.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Tutoring.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -318,6 +321,8 @@
 		4FEC4D5122111F75005D7F32 /* Expand */ = {
 			isa = PBXGroup;
 			children = (
+				60273891237D0253009CBF88 /* NSObject+Throttle.h */,
+				60273890237D0253009CBF88 /* NSObject+Throttle.m */,
 				4FEC4D4B22111D8D005D7F32 /* NSString+RSAddition.h */,
 				4FEC4D4822111D8C005D7F32 /* NSString+RSAddition.m */,
 				4FEC4D4622111A7D005D7F32 /* UIViewController+RSAlertVC.h */,
@@ -586,6 +591,7 @@
 				4FEC4D3C22110E3C005D7F32 /* RSUtilsMethod.m in Sources */,
 				4FEC4D44221118E4005D7F32 /* UIScrollView+RSRefresh.m in Sources */,
 				4FEC4D2F2211003C005D7F32 /* TGBaseNavigationController.m in Sources */,
+				60273892237D0253009CBF88 /* NSObject+Throttle.m in Sources */,
 				4FEC4D372211061A005D7F32 /* UIColor+TGColor.m in Sources */,
 				4F235D1A233D228B00B8CE45 /* JFBaseRequest.m in Sources */,
 				4FEC4D3D22110E3C005D7F32 /* RSHUD.m in Sources */,
