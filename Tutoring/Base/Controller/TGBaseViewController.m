@@ -25,6 +25,7 @@
 - (void)viewDidLoad {
     [super viewDidLoad];
     [self configNavigationBar];
+  
 }
 
 - (void)viewWillAppear:(BOOL)animated {
