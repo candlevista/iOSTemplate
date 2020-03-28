@@ -15,5 +15,7 @@ pod 'YBAttributeTextTapAction'
 pod 'ReactiveCocoa', '~> 2.5'
 pod 'iCarousel'
 pod 'EasyReact'
+pod 'Yoga'
+pod 'YogaKit'
 
 end
