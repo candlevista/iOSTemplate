@@ -128,4 +128,8 @@
     self.navigationBar.titleLabel.text = title;
 }
 
+- (BOOL)isVisible {
+    return (self.isViewLoaded && self.view.window);
+}
+
 @end

@@ -385,7 +385,6 @@
 				4FD2BE4D21FCD289004DAF46 /* Frameworks */,
 				4FD2BE4E21FCD289004DAF46 /* Resources */,
 				9DC09FB5F2A768FE89FC21B0 /* [CP] Embed Pods Frameworks */,
-				A94994424B8029E2DF2C49DA /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -576,25 +575,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Tutoring/Pods-Tutoring-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		A94994424B8029E2DF2C49DA /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Tutoring/Pods-Tutoring-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */

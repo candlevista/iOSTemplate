@@ -15,6 +15,7 @@ NS_ASSUME_NONNULL_BEGIN
 
 @property (nonatomic, assign) BOOL noPopGestureRecognizer;      ///< 禁止侧滑返回，默认允许
 @property (nonatomic, copy) NSString *popVCClassName;           ///< 需要返回到哪个页面
+@property (nonatomic, assign, readonly) BOOL isVisible;
 
 @property (nonatomic, strong) TGBaseNavigationBar *navigationBar;
 

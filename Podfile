@@ -2,20 +2,24 @@ platform :ios, '8.0'
 use_frameworks!
 inhibit_all_warnings!
 
-target "Tutoring" do
-
-pod 'Masonry'
-pod 'YTKNetwork'
-pod 'MJRefresh'
-pod 'IQKeyboardManager'
-pod 'YYKit'
-pod 'MBProgressHUD'
-pod 'DZNEmptyDataSet'
-pod 'YBAttributeTextTapAction'
-pod 'ReactiveCocoa', '~> 2.5'
-pod 'iCarousel'
-pod 'EasyReact'
-pod 'Yoga'
-pod 'YogaKit'
-
+# ruby语法
+# target数组 如果有新的target直接加入该数组
+targetsArray = ['Tutoring']
+# 循环
+targetsArray.each do |t|
+  target t do
+    pod 'Masonry'
+    pod 'YTKNetwork'
+    pod 'MJRefresh'
+    pod 'IQKeyboardManager'
+    pod 'YYKit'
+    pod 'MBProgressHUD'
+    pod 'DZNEmptyDataSet'
+    pod 'YBAttributeTextTapAction'
+    pod 'ReactiveCocoa', '~> 2.5'
+    pod 'iCarousel'
+    pod 'EasyReact'
+    pod 'Yoga'
+    pod 'YogaKit'
+  end
 end
