@@ -1,10 +1,10 @@
-platform :ios, '8.0'
+platform :ios, '9.0'
 use_frameworks!
 inhibit_all_warnings!
 
 # ruby语法
 # target数组 如果有新的target直接加入该数组
-targetsArray = ['Tutoring']
+targetsArray = ['iOSTemplate']
 # 循环
 targetsArray.each do |t|
   target t do
@@ -21,5 +21,6 @@ targetsArray.each do |t|
     pod 'EasyReact'
     pod 'Yoga'
     pod 'YogaKit'
+    pod 'IGListKit', '~> 4.0.0'
   end
 end

@@ -1,0 +1,636 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		336253BD30954491A21B2A26 /* Pods_iOSTemplate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65AF3E2359203E9DEF315002 /* Pods_iOSTemplate.framework */; };
+		602B1BEC24BD5184008C0F3D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1BEB24BD5184008C0F3D /* AppDelegate.m */; };
+		602B1BEF24BD5184008C0F3D /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1BEE24BD5184008C0F3D /* SceneDelegate.m */; };
+		602B1BF224BD5184008C0F3D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1BF124BD5184008C0F3D /* ViewController.m */; };
+		602B1BF524BD5184008C0F3D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 602B1BF324BD5184008C0F3D /* Main.storyboard */; };
+		602B1BF724BD5186008C0F3D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 602B1BF624BD5186008C0F3D /* Assets.xcassets */; };
+		602B1BFA24BD5186008C0F3D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 602B1BF824BD5186008C0F3D /* LaunchScreen.storyboard */; };
+		602B1BFD24BD5186008C0F3D /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1BFC24BD5186008C0F3D /* main.m */; };
+		602B1C3C24BD51F4008C0F3D /* UIColor+TGColor.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C0824BD51F2008C0F3D /* UIColor+TGColor.m */; };
+		602B1C3D24BD51F4008C0F3D /* UITableViewCell+TGAddition.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C0924BD51F2008C0F3D /* UITableViewCell+TGAddition.m */; };
+		602B1C3E24BD51F4008C0F3D /* UITableView+TGAddition.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C0A24BD51F2008C0F3D /* UITableView+TGAddition.m */; };
+		602B1C3F24BD51F4008C0F3D /* TGEmptyView.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C0C24BD51F2008C0F3D /* TGEmptyView.m */; };
+		602B1C4024BD51F4008C0F3D /* UIViewController+RSAlertVC.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C1224BD51F2008C0F3D /* UIViewController+RSAlertVC.m */; };
+		602B1C4124BD51F4008C0F3D /* NSString+RSAddition.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C1324BD51F2008C0F3D /* NSString+RSAddition.m */; };
+		602B1C4224BD51F4008C0F3D /* UIScrollView+RSRefresh.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C1424BD51F2008C0F3D /* UIScrollView+RSRefresh.m */; };
+		602B1C4324BD51F4008C0F3D /* UIButton+RSEnlargeTouchArea.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C1524BD51F2008C0F3D /* UIButton+RSEnlargeTouchArea.m */; };
+		602B1C4524BD51F4008C0F3D /* RSUtilsMethod.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C1A24BD51F2008C0F3D /* RSUtilsMethod.m */; };
+		602B1C4624BD51F4008C0F3D /* RSHUD.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C1B24BD51F2008C0F3D /* RSHUD.m */; };
+		602B1C4724BD51F4008C0F3D /* TGBaseViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C2324BD51F3008C0F3D /* TGBaseViewController.m */; };
+		602B1C4824BD51F4008C0F3D /* TGBaseNavigationController.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C2424BD51F3008C0F3D /* TGBaseNavigationController.m */; };
+		602B1C4924BD51F4008C0F3D /* TGPageModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C2924BD51F3008C0F3D /* TGPageModel.m */; };
+		602B1C4A24BD51F4008C0F3D /* TGBaseCollectionAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C2A24BD51F3008C0F3D /* TGBaseCollectionAdapter.m */; };
+		602B1C4B24BD51F4008C0F3D /* TGBaseTableAdapter.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C2B24BD51F3008C0F3D /* TGBaseTableAdapter.m */; };
+		602B1C4C24BD51F4008C0F3D /* TGBaseNavigationBar.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C2F24BD51F3008C0F3D /* TGBaseNavigationBar.m */; };
+		602B1C4D24BD51F4008C0F3D /* JFBaseAlertView.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C3024BD51F3008C0F3D /* JFBaseAlertView.m */; };
+		602B1C4E24BD51F4008C0F3D /* JFBaseRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C3424BD51F4008C0F3D /* JFBaseRequest.m */; };
+		602B1C4F24BD51F4008C0F3D /* JFBatchRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C3524BD51F4008C0F3D /* JFBatchRequest.m */; };
+		602B1C5224BD7F3C008C0F3D /* NSObject+Debounce.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C5124BD7F3C008C0F3D /* NSObject+Debounce.m */; };
+		602B1C5524BD8011008C0F3D /* RSFileManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C5424BD8011008C0F3D /* RSFileManager.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0C7E03716DF0E02B22A86D77 /* Pods-iOSTemplate.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iOSTemplate.release.xcconfig"; path = "Target Support Files/Pods-iOSTemplate/Pods-iOSTemplate.release.xcconfig"; sourceTree = "<group>"; };
+		602B1BE724BD5183008C0F3D /* iOSTemplate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSTemplate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		602B1BEA24BD5184008C0F3D /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		602B1BEB24BD5184008C0F3D /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		602B1BED24BD5184008C0F3D /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		602B1BEE24BD5184008C0F3D /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		602B1BF024BD5184008C0F3D /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		602B1BF124BD5184008C0F3D /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		602B1BF424BD5184008C0F3D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		602B1BF624BD5186008C0F3D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		602B1BF924BD5186008C0F3D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		602B1BFB24BD5186008C0F3D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		602B1BFC24BD5186008C0F3D /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		602B1C0324BD51F1008C0F3D /* PrefixHeader.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = PrefixHeader.pch; sourceTree = "<group>"; };
+		602B1C0624BD51F2008C0F3D /* UITableView+TGAddition.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UITableView+TGAddition.h"; sourceTree = "<group>"; };
+		602B1C0724BD51F2008C0F3D /* UITableViewCell+TGAddition.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UITableViewCell+TGAddition.h"; sourceTree = "<group>"; };
+		602B1C0824BD51F2008C0F3D /* UIColor+TGColor.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIColor+TGColor.m"; sourceTree = "<group>"; };
+		602B1C0924BD51F2008C0F3D /* UITableViewCell+TGAddition.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UITableViewCell+TGAddition.m"; sourceTree = "<group>"; };
+		602B1C0A24BD51F2008C0F3D /* UITableView+TGAddition.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UITableView+TGAddition.m"; sourceTree = "<group>"; };
+		602B1C0B24BD51F2008C0F3D /* UIColor+TGColor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIColor+TGColor.h"; sourceTree = "<group>"; };
+		602B1C0C24BD51F2008C0F3D /* TGEmptyView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TGEmptyView.m; sourceTree = "<group>"; };
+		602B1C0D24BD51F2008C0F3D /* TGEmptyView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGEmptyView.h; sourceTree = "<group>"; };
+		602B1C1124BD51F2008C0F3D /* UIButton+RSEnlargeTouchArea.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIButton+RSEnlargeTouchArea.h"; sourceTree = "<group>"; };
+		602B1C1224BD51F2008C0F3D /* UIViewController+RSAlertVC.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIViewController+RSAlertVC.m"; sourceTree = "<group>"; };
+		602B1C1324BD51F2008C0F3D /* NSString+RSAddition.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "NSString+RSAddition.m"; sourceTree = "<group>"; };
+		602B1C1424BD51F2008C0F3D /* UIScrollView+RSRefresh.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIScrollView+RSRefresh.m"; sourceTree = "<group>"; };
+		602B1C1524BD51F2008C0F3D /* UIButton+RSEnlargeTouchArea.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIButton+RSEnlargeTouchArea.m"; sourceTree = "<group>"; };
+		602B1C1724BD51F2008C0F3D /* UIScrollView+RSRefresh.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIScrollView+RSRefresh.h"; sourceTree = "<group>"; };
+		602B1C1824BD51F2008C0F3D /* NSString+RSAddition.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "NSString+RSAddition.h"; sourceTree = "<group>"; };
+		602B1C1924BD51F2008C0F3D /* UIViewController+RSAlertVC.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIViewController+RSAlertVC.h"; sourceTree = "<group>"; };
+		602B1C1A24BD51F2008C0F3D /* RSUtilsMethod.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RSUtilsMethod.m; sourceTree = "<group>"; };
+		602B1C1B24BD51F2008C0F3D /* RSHUD.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = RSHUD.m; sourceTree = "<group>"; };
+		602B1C1C24BD51F2008C0F3D /* RSUtilsMethod.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RSUtilsMethod.h; sourceTree = "<group>"; };
+		602B1C1D24BD51F2008C0F3D /* RSHUD.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RSHUD.h; sourceTree = "<group>"; };
+		602B1C1E24BD51F3008C0F3D /* RSMultipleCellProtocol.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RSMultipleCellProtocol.h; sourceTree = "<group>"; };
+		602B1C2124BD51F3008C0F3D /* TGBaseViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGBaseViewController.h; sourceTree = "<group>"; };
+		602B1C2224BD51F3008C0F3D /* TGBaseNavigationController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGBaseNavigationController.h; sourceTree = "<group>"; };
+		602B1C2324BD51F3008C0F3D /* TGBaseViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TGBaseViewController.m; sourceTree = "<group>"; };
+		602B1C2424BD51F3008C0F3D /* TGBaseNavigationController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TGBaseNavigationController.m; sourceTree = "<group>"; };
+		602B1C2624BD51F3008C0F3D /* TGPageModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGPageModel.h; sourceTree = "<group>"; };
+		602B1C2724BD51F3008C0F3D /* TGBaseTableAdapter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGBaseTableAdapter.h; sourceTree = "<group>"; };
+		602B1C2824BD51F3008C0F3D /* TGBaseCollectionAdapter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGBaseCollectionAdapter.h; sourceTree = "<group>"; };
+		602B1C2924BD51F3008C0F3D /* TGPageModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TGPageModel.m; sourceTree = "<group>"; };
+		602B1C2A24BD51F3008C0F3D /* TGBaseCollectionAdapter.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TGBaseCollectionAdapter.m; sourceTree = "<group>"; };
+		602B1C2B24BD51F3008C0F3D /* TGBaseTableAdapter.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TGBaseTableAdapter.m; sourceTree = "<group>"; };
+		602B1C2D24BD51F3008C0F3D /* TGBaseNavigationBar.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGBaseNavigationBar.h; sourceTree = "<group>"; };
+		602B1C2E24BD51F3008C0F3D /* JFBaseAlertView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JFBaseAlertView.h; sourceTree = "<group>"; };
+		602B1C2F24BD51F3008C0F3D /* TGBaseNavigationBar.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TGBaseNavigationBar.m; sourceTree = "<group>"; };
+		602B1C3024BD51F3008C0F3D /* JFBaseAlertView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JFBaseAlertView.m; sourceTree = "<group>"; };
+		602B1C3224BD51F3008C0F3D /* JFBaseRequest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JFBaseRequest.h; sourceTree = "<group>"; };
+		602B1C3324BD51F4008C0F3D /* JFBatchRequest.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = JFBatchRequest.h; sourceTree = "<group>"; };
+		602B1C3424BD51F4008C0F3D /* JFBaseRequest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JFBaseRequest.m; sourceTree = "<group>"; };
+		602B1C3524BD51F4008C0F3D /* JFBatchRequest.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = JFBatchRequest.m; sourceTree = "<group>"; };
+		602B1C3724BD51F4008C0F3D /* TGUtilsMarco.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGUtilsMarco.h; sourceTree = "<group>"; };
+		602B1C3824BD51F4008C0F3D /* TGNotificationKey.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGNotificationKey.h; sourceTree = "<group>"; };
+		602B1C3924BD51F4008C0F3D /* TGThirdPartyKey.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGThirdPartyKey.h; sourceTree = "<group>"; };
+		602B1C3A24BD51F4008C0F3D /* TGBlock.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGBlock.h; sourceTree = "<group>"; };
+		602B1C3B24BD51F4008C0F3D /* TGEnum.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TGEnum.h; sourceTree = "<group>"; };
+		602B1C5024BD7F3C008C0F3D /* NSObject+Debounce.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "NSObject+Debounce.h"; path = "iOSTemplate/Pubilc/Expand/NSObject+Debounce.h"; sourceTree = SOURCE_ROOT; };
+		602B1C5124BD7F3C008C0F3D /* NSObject+Debounce.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "NSObject+Debounce.m"; path = "iOSTemplate/Pubilc/Expand/NSObject+Debounce.m"; sourceTree = SOURCE_ROOT; };
+		602B1C5324BD8011008C0F3D /* RSFileManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RSFileManager.h; sourceTree = "<group>"; };
+		602B1C5424BD8011008C0F3D /* RSFileManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RSFileManager.m; sourceTree = "<group>"; };
+		65AF3E2359203E9DEF315002 /* Pods_iOSTemplate.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_iOSTemplate.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D075FD4A5894A7899712E454 /* Pods-iOSTemplate.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iOSTemplate.debug.xcconfig"; path = "Target Support Files/Pods-iOSTemplate/Pods-iOSTemplate.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		602B1BE424BD5183008C0F3D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				336253BD30954491A21B2A26 /* Pods_iOSTemplate.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		602B1BDE24BD5183008C0F3D = {
+			isa = PBXGroup;
+			children = (
+				602B1BE924BD5184008C0F3D /* iOSTemplate */,
+				602B1BE824BD5183008C0F3D /* Products */,
+				B3D67E55C6702296B0B0AC5B /* Pods */,
+				AA32B7E58641A799049BCBBA /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		602B1BE824BD5183008C0F3D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				602B1BE724BD5183008C0F3D /* iOSTemplate.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		602B1BE924BD5184008C0F3D /* iOSTemplate */ = {
+			isa = PBXGroup;
+			children = (
+				602B1BEA24BD5184008C0F3D /* AppDelegate.h */,
+				602B1BEB24BD5184008C0F3D /* AppDelegate.m */,
+				602B1C1F24BD51F3008C0F3D /* Base */,
+				602B1C3624BD51F4008C0F3D /* Marco */,
+				602B1C0324BD51F1008C0F3D /* PrefixHeader.pch */,
+				602B1C0424BD51F1008C0F3D /* Pubilc */,
+				602B1C0E24BD51F2008C0F3D /* Utils */,
+				602B1BED24BD5184008C0F3D /* SceneDelegate.h */,
+				602B1BEE24BD5184008C0F3D /* SceneDelegate.m */,
+				602B1BF024BD5184008C0F3D /* ViewController.h */,
+				602B1BF124BD5184008C0F3D /* ViewController.m */,
+				602B1BF324BD5184008C0F3D /* Main.storyboard */,
+				602B1BF624BD5186008C0F3D /* Assets.xcassets */,
+				602B1BF824BD5186008C0F3D /* LaunchScreen.storyboard */,
+				602B1BFB24BD5186008C0F3D /* Info.plist */,
+				602B1BFC24BD5186008C0F3D /* main.m */,
+			);
+			path = iOSTemplate;
+			sourceTree = "<group>";
+		};
+		602B1C0424BD51F1008C0F3D /* Pubilc */ = {
+			isa = PBXGroup;
+			children = (
+				602B1C0524BD51F2008C0F3D /* Expand */,
+				602B1C0D24BD51F2008C0F3D /* TGEmptyView.h */,
+				602B1C0C24BD51F2008C0F3D /* TGEmptyView.m */,
+			);
+			path = Pubilc;
+			sourceTree = "<group>";
+		};
+		602B1C0524BD51F2008C0F3D /* Expand */ = {
+			isa = PBXGroup;
+			children = (
+				602B1C0B24BD51F2008C0F3D /* UIColor+TGColor.h */,
+				602B1C0824BD51F2008C0F3D /* UIColor+TGColor.m */,
+				602B1C0624BD51F2008C0F3D /* UITableView+TGAddition.h */,
+				602B1C0A24BD51F2008C0F3D /* UITableView+TGAddition.m */,
+				602B1C0724BD51F2008C0F3D /* UITableViewCell+TGAddition.h */,
+				602B1C0924BD51F2008C0F3D /* UITableViewCell+TGAddition.m */,
+			);
+			path = Expand;
+			sourceTree = "<group>";
+		};
+		602B1C0E24BD51F2008C0F3D /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				602B1C0F24BD51F2008C0F3D /* Expand */,
+				602B1C1D24BD51F2008C0F3D /* RSHUD.h */,
+				602B1C1B24BD51F2008C0F3D /* RSHUD.m */,
+				602B1C1E24BD51F3008C0F3D /* RSMultipleCellProtocol.h */,
+				602B1C1C24BD51F2008C0F3D /* RSUtilsMethod.h */,
+				602B1C1A24BD51F2008C0F3D /* RSUtilsMethod.m */,
+				602B1C5324BD8011008C0F3D /* RSFileManager.h */,
+				602B1C5424BD8011008C0F3D /* RSFileManager.m */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		602B1C0F24BD51F2008C0F3D /* Expand */ = {
+			isa = PBXGroup;
+			children = (
+				602B1C5024BD7F3C008C0F3D /* NSObject+Debounce.h */,
+				602B1C5124BD7F3C008C0F3D /* NSObject+Debounce.m */,
+				602B1C1824BD51F2008C0F3D /* NSString+RSAddition.h */,
+				602B1C1324BD51F2008C0F3D /* NSString+RSAddition.m */,
+				602B1C1124BD51F2008C0F3D /* UIButton+RSEnlargeTouchArea.h */,
+				602B1C1524BD51F2008C0F3D /* UIButton+RSEnlargeTouchArea.m */,
+				602B1C1724BD51F2008C0F3D /* UIScrollView+RSRefresh.h */,
+				602B1C1424BD51F2008C0F3D /* UIScrollView+RSRefresh.m */,
+				602B1C1924BD51F2008C0F3D /* UIViewController+RSAlertVC.h */,
+				602B1C1224BD51F2008C0F3D /* UIViewController+RSAlertVC.m */,
+			);
+			path = Expand;
+			sourceTree = "<group>";
+		};
+		602B1C1F24BD51F3008C0F3D /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				602B1C2024BD51F3008C0F3D /* Controller */,
+				602B1C2524BD51F3008C0F3D /* Model */,
+				602B1C3124BD51F3008C0F3D /* Request */,
+				602B1C2C24BD51F3008C0F3D /* View */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		602B1C2024BD51F3008C0F3D /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				602B1C2224BD51F3008C0F3D /* TGBaseNavigationController.h */,
+				602B1C2424BD51F3008C0F3D /* TGBaseNavigationController.m */,
+				602B1C2124BD51F3008C0F3D /* TGBaseViewController.h */,
+				602B1C2324BD51F3008C0F3D /* TGBaseViewController.m */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		602B1C2524BD51F3008C0F3D /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				602B1C2824BD51F3008C0F3D /* TGBaseCollectionAdapter.h */,
+				602B1C2A24BD51F3008C0F3D /* TGBaseCollectionAdapter.m */,
+				602B1C2724BD51F3008C0F3D /* TGBaseTableAdapter.h */,
+				602B1C2B24BD51F3008C0F3D /* TGBaseTableAdapter.m */,
+				602B1C2624BD51F3008C0F3D /* TGPageModel.h */,
+				602B1C2924BD51F3008C0F3D /* TGPageModel.m */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		602B1C2C24BD51F3008C0F3D /* View */ = {
+			isa = PBXGroup;
+			children = (
+				602B1C2E24BD51F3008C0F3D /* JFBaseAlertView.h */,
+				602B1C3024BD51F3008C0F3D /* JFBaseAlertView.m */,
+				602B1C2D24BD51F3008C0F3D /* TGBaseNavigationBar.h */,
+				602B1C2F24BD51F3008C0F3D /* TGBaseNavigationBar.m */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		602B1C3124BD51F3008C0F3D /* Request */ = {
+			isa = PBXGroup;
+			children = (
+				602B1C3224BD51F3008C0F3D /* JFBaseRequest.h */,
+				602B1C3424BD51F4008C0F3D /* JFBaseRequest.m */,
+				602B1C3324BD51F4008C0F3D /* JFBatchRequest.h */,
+				602B1C3524BD51F4008C0F3D /* JFBatchRequest.m */,
+			);
+			path = Request;
+			sourceTree = "<group>";
+		};
+		602B1C3624BD51F4008C0F3D /* Marco */ = {
+			isa = PBXGroup;
+			children = (
+				602B1C3A24BD51F4008C0F3D /* TGBlock.h */,
+				602B1C3B24BD51F4008C0F3D /* TGEnum.h */,
+				602B1C3824BD51F4008C0F3D /* TGNotificationKey.h */,
+				602B1C3924BD51F4008C0F3D /* TGThirdPartyKey.h */,
+				602B1C3724BD51F4008C0F3D /* TGUtilsMarco.h */,
+			);
+			path = Marco;
+			sourceTree = "<group>";
+		};
+		AA32B7E58641A799049BCBBA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				65AF3E2359203E9DEF315002 /* Pods_iOSTemplate.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B3D67E55C6702296B0B0AC5B /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				D075FD4A5894A7899712E454 /* Pods-iOSTemplate.debug.xcconfig */,
+				0C7E03716DF0E02B22A86D77 /* Pods-iOSTemplate.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		602B1BE624BD5183008C0F3D /* iOSTemplate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 602B1C0024BD5186008C0F3D /* Build configuration list for PBXNativeTarget "iOSTemplate" */;
+			buildPhases = (
+				9BD471785259816B4642442B /* [CP] Check Pods Manifest.lock */,
+				602B1BE324BD5183008C0F3D /* Sources */,
+				602B1BE424BD5183008C0F3D /* Frameworks */,
+				602B1BE524BD5183008C0F3D /* Resources */,
+				CC64C0D4050746DFACD8D932 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iOSTemplate;
+			productName = iOSTemplate;
+			productReference = 602B1BE724BD5183008C0F3D /* iOSTemplate.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		602B1BDF24BD5183008C0F3D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1130;
+				ORGANIZATIONNAME = ClariS;
+				TargetAttributes = {
+					602B1BE624BD5183008C0F3D = {
+						CreatedOnToolsVersion = 11.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 602B1BE224BD5183008C0F3D /* Build configuration list for PBXProject "iOSTemplate" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 602B1BDE24BD5183008C0F3D;
+			productRefGroup = 602B1BE824BD5183008C0F3D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				602B1BE624BD5183008C0F3D /* iOSTemplate */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		602B1BE524BD5183008C0F3D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				602B1BFA24BD5186008C0F3D /* LaunchScreen.storyboard in Resources */,
+				602B1BF724BD5186008C0F3D /* Assets.xcassets in Resources */,
+				602B1BF524BD5184008C0F3D /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		9BD471785259816B4642442B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-iOSTemplate-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		CC64C0D4050746DFACD8D932 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-iOSTemplate/Pods-iOSTemplate-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-iOSTemplate/Pods-iOSTemplate-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-iOSTemplate/Pods-iOSTemplate-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		602B1BE324BD5183008C0F3D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				602B1C4324BD51F4008C0F3D /* UIButton+RSEnlargeTouchArea.m in Sources */,
+				602B1C4824BD51F4008C0F3D /* TGBaseNavigationController.m in Sources */,
+				602B1C4E24BD51F4008C0F3D /* JFBaseRequest.m in Sources */,
+				602B1C4224BD51F4008C0F3D /* UIScrollView+RSRefresh.m in Sources */,
+				602B1C3E24BD51F4008C0F3D /* UITableView+TGAddition.m in Sources */,
+				602B1C4A24BD51F4008C0F3D /* TGBaseCollectionAdapter.m in Sources */,
+				602B1C5224BD7F3C008C0F3D /* NSObject+Debounce.m in Sources */,
+				602B1C5524BD8011008C0F3D /* RSFileManager.m in Sources */,
+				602B1C4924BD51F4008C0F3D /* TGPageModel.m in Sources */,
+				602B1BF224BD5184008C0F3D /* ViewController.m in Sources */,
+				602B1C4524BD51F4008C0F3D /* RSUtilsMethod.m in Sources */,
+				602B1C4724BD51F4008C0F3D /* TGBaseViewController.m in Sources */,
+				602B1C4B24BD51F4008C0F3D /* TGBaseTableAdapter.m in Sources */,
+				602B1C4624BD51F4008C0F3D /* RSHUD.m in Sources */,
+				602B1BEC24BD5184008C0F3D /* AppDelegate.m in Sources */,
+				602B1C4F24BD51F4008C0F3D /* JFBatchRequest.m in Sources */,
+				602B1C3D24BD51F4008C0F3D /* UITableViewCell+TGAddition.m in Sources */,
+				602B1C4D24BD51F4008C0F3D /* JFBaseAlertView.m in Sources */,
+				602B1BFD24BD5186008C0F3D /* main.m in Sources */,
+				602B1C3F24BD51F4008C0F3D /* TGEmptyView.m in Sources */,
+				602B1C4024BD51F4008C0F3D /* UIViewController+RSAlertVC.m in Sources */,
+				602B1BEF24BD5184008C0F3D /* SceneDelegate.m in Sources */,
+				602B1C4C24BD51F4008C0F3D /* TGBaseNavigationBar.m in Sources */,
+				602B1C4124BD51F4008C0F3D /* NSString+RSAddition.m in Sources */,
+				602B1C3C24BD51F4008C0F3D /* UIColor+TGColor.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		602B1BF324BD5184008C0F3D /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				602B1BF424BD5184008C0F3D /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		602B1BF824BD5186008C0F3D /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				602B1BF924BD5186008C0F3D /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		602B1BFE24BD5186008C0F3D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		602B1BFF24BD5186008C0F3D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		602B1C0124BD5186008C0F3D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D075FD4A5894A7899712E454 /* Pods-iOSTemplate.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GCC_PREFIX_HEADER = "$(SRCROOT)/iOSTemplate/PrefixHeader.pch";
+				INFOPLIST_FILE = iOSTemplate/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.claris.iOSTemplate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		602B1C0224BD5186008C0F3D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0C7E03716DF0E02B22A86D77 /* Pods-iOSTemplate.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				GCC_PREFIX_HEADER = "$(SRCROOT)/iOSTemplate/PrefixHeader.pch";
+				INFOPLIST_FILE = iOSTemplate/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.claris.iOSTemplate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		602B1BE224BD5183008C0F3D /* Build configuration list for PBXProject "iOSTemplate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				602B1BFE24BD5186008C0F3D /* Debug */,
+				602B1BFF24BD5186008C0F3D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		602B1C0024BD5186008C0F3D /* Build configuration list for PBXNativeTarget "iOSTemplate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				602B1C0124BD5186008C0F3D /* Debug */,
+				602B1C0224BD5186008C0F3D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 602B1BDF24BD5183008C0F3D /* Project object */;
+}

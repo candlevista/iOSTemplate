@@ -7,8 +7,8 @@
 //
 
 #import "JFBaseRequest.h"
-#import "JFUserManager+Setter.h"
-#import "JFGlobalAlertManager.h"
+//#import "JFUserManager+Setter.h"
+//#import "JFGlobalAlertManager.h"
 
 @interface JFBaseRequest ()
 
@@ -20,34 +20,34 @@
 @implementation JFBaseRequest
 
 - (void)startWithCompletionBlock:(JFRequestCompletionBlock)completionBlock {
-    [super startWithCompletionBlockWithSuccess:^(__kindof YTKBaseRequest * _Nonnull request) {
-        NSDictionary *dict = self.responseJSONObject[@"status"];
-        NSInteger errCode = [self resultCode];
-        if (errCode == 506) {
-            [[YTKNetworkAgent sharedAgent] cancelAllRequests];
-            [[JFUserManager sharedInstance] clearUserInfo];
-            [[NSNotificationCenter defaultCenter] postNotificationName:kJFLoginInvalidNotification object:nil];
-        }
-        if ([[JFGlobalAlertManager sharedInstance] handleRequest:request]) {
-        } else if (errCode != 200) {
-            NSString *message = dict[@"message"] ?: kNetworkError;
-            ((JFBaseRequest *)request).customError = [NSError errorWithDomain:@"com.chd.chd56lc" code:errCode userInfo:@{NSLocalizedDescriptionKey:message}];
-        } else {
-            NSString *token = request.responseHeaders[kJFAccessToken];
-            if (token.length > 0 && ![token isEqualToString:@"null"]) {
-                [JFUserManager sharedInstance].token = token;
-            }
-        }
-        if (completionBlock) {
-            completionBlock((JFBaseRequest *)request);
-        }
-    } failure:^(__kindof YTKBaseRequest * _Nonnull request) {
-        if (completionBlock) {
-            NSString *message = kNetworkError;
-            ((JFBaseRequest *)request).customError = [NSError errorWithDomain:@"com.chd.chd56lc" code:request.error.code userInfo:@{NSLocalizedDescriptionKey:message}];
-            completionBlock((JFBaseRequest *)request);
-        }
-    }];
+//    [super startWithCompletionBlockWithSuccess:^(__kindof YTKBaseRequest * _Nonnull request) {
+//        NSDictionary *dict = self.responseJSONObject[@"status"];
+//        NSInteger errCode = [self resultCode];
+//        if (errCode == 506) {
+//            [[YTKNetworkAgent sharedAgent] cancelAllRequests];
+//            [[JFUserManager sharedInstance] clearUserInfo];
+//            [[NSNotificationCenter defaultCenter] postNotificationName:kJFLoginInvalidNotification object:nil];
+//        }
+//        if ([[JFGlobalAlertManager sharedInstance] handleRequest:request]) {
+//        } else if (errCode != 200) {
+//            NSString *message = dict[@"message"] ?: kNetworkError;
+//            ((JFBaseRequest *)request).customError = [NSError errorWithDomain:@"com.chd.chd56lc" code:errCode userInfo:@{NSLocalizedDescriptionKey:message}];
+//        } else {
+//            NSString *token = request.responseHeaders[kJFAccessToken];
+//            if (token.length > 0 && ![token isEqualToString:@"null"]) {
+//                [JFUserManager sharedInstance].token = token;
+//            }
+//        }
+//        if (completionBlock) {
+//            completionBlock((JFBaseRequest *)request);
+//        }
+//    } failure:^(__kindof YTKBaseRequest * _Nonnull request) {
+//        if (completionBlock) {
+//            NSString *message = kNetworkError;
+//            ((JFBaseRequest *)request).customError = [NSError errorWithDomain:@"com.chd.chd56lc" code:request.error.code userInfo:@{NSLocalizedDescriptionKey:message}];
+//            completionBlock((JFBaseRequest *)request);
+//        }
+//    }];
 }
 
 - (BOOL)isSucceed {
@@ -93,13 +93,13 @@
     return @"";
 }
 
-- (NSDictionary<NSString *,NSString *> *)requestHeaderFieldValueDictionary {
-    NSString *token = [JFUserManager sharedInstance].token;
-    NSMutableDictionary *dic = [NSMutableDictionary dictionary];
-    [dic setValue:@"1" forKey:@"p2b-channel"];
-    [dic setValue:token forKey:kJFAccessToken];
-    return dic;
-}
+//- (NSDictionary<NSString *,NSString *> *)requestHeaderFieldValueDictionary {
+//    NSString *token = [JFUserManager sharedInstance].token;
+//    NSMutableDictionary *dic = [NSMutableDictionary dictionary];
+//    [dic setValue:@"1" forKey:@"p2b-channel"];
+//    [dic setValue:token forKey:kJFAccessToken];
+//    return dic;
+//}
 
 @end
 
