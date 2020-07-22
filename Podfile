@@ -22,5 +22,7 @@ targetsArray.each do |t|
     pod 'Yoga'
     pod 'YogaKit'
     pod 'IGListKit', '~> 4.0.0'
+    pod 'Test2',    :path => './Test2'
+    pod 'Resource',    :path => './Resource'
   end
 end

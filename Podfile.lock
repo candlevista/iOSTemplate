@@ -29,6 +29,9 @@ PODS:
   - ReactiveCocoa/no-arc (2.5)
   - ReactiveCocoa/UI (2.5):
     - ReactiveCocoa/Core
+  - Resource (1.0.0)
+  - Test2 (1.0.0):
+    - Masonry
   - YBAttributeTextTapAction (3.0.3)
   - Yoga (1.14.0)
   - YogaKit (1.18.1):
@@ -49,6 +52,8 @@ DEPENDENCIES:
   - MBProgressHUD
   - MJRefresh
   - ReactiveCocoa (~> 2.5)
+  - Resource (from `./Resource`)
+  - Test2 (from `./Test2`)
   - YBAttributeTextTapAction
   - Yoga
   - YogaKit
@@ -77,6 +82,12 @@ SPEC REPOS:
     - YTKNetwork
     - YYKit
 
+EXTERNAL SOURCES:
+  Resource:
+    :path: "./Resource"
+  Test2:
+    :path: "./Test2"
+
 SPEC CHECKSUMS:
   AFNetworking: 7864c38297c79aaca1500c33288e429c3451fdce
   DZNEmptyDataSet: 9525833b9e68ac21c30253e1d3d7076cc828eaa7
@@ -92,12 +103,14 @@ SPEC CHECKSUMS:
   MBProgressHUD: 3ee5efcc380f6a79a7cc9b363dd669c5e1ae7406
   MJRefresh: 53e3e3219f204425ee6d3e62e8733d3295944cd6
   ReactiveCocoa: e2db045570aa97c695e7aa97c2bcab222ae51f4a
+  Resource: 609c7dbcfec46b835f358a40e29aac944083a25e
+  Test2: beeacf73f9d5e6dca646ddb24826c3ed5192629c
   YBAttributeTextTapAction: b7e61f0265b5673e7ce7bad7319e8eff9e209a2b
   Yoga: cff67a400f6b74dc38eb0bad4f156673d9aa980c
   YogaKit: f782866e155069a2cca2517aafea43200b01fd5a
   YTKNetwork: 0587ce85fda2e2c591405089cc9aaa61649aa5ed
   YYKit: 7cda43304a8dc3696c449041e2cb3107b4e236e7
 
-PODFILE CHECKSUM: 2b4d600e85d242a37aeb2c3db619bb7758fe733a
+PODFILE CHECKSUM: df54a56d3d54d62207a7797d725157e8180c8636
 
 COCOAPODS: 1.9.3
