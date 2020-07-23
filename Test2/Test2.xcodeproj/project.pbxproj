@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		603C84DE24C941B60078BE6B /* Test2Swift.swift in Sources */ = {isa = PBXBuildFile; fileRef = 603C84DD24C941B60078BE6B /* Test2Swift.swift */; };
 		606E50F524C829E5009E743E /* Test2Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 606E50F424C829E5009E743E /* Test2Assets.xcassets */; };
 		606E510A24C82A4E009E743E /* Test2CusViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 606E510124C82A4D009E743E /* Test2CusViewController.xib */; };
 		606E510B24C82A4E009E743E /* Test2View.m in Sources */ = {isa = PBXBuildFile; fileRef = 606E510424C82A4D009E743E /* Test2View.m */; };
@@ -16,6 +17,8 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		603C84D824C9419C0078BE6B /* Test2-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Test2-Bridging-Header.h"; sourceTree = "<group>"; };
+		603C84DD24C941B60078BE6B /* Test2Swift.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Test2Swift.swift; sourceTree = "<group>"; };
 		606E50E524C829E4009E743E /* Test2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Test2.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		606E50F424C829E5009E743E /* Test2Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Test2Assets.xcassets; sourceTree = "<group>"; };
 		606E50F924C829E5009E743E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -69,8 +72,10 @@
 				606E510424C82A4D009E743E /* Test2View.m */,
 				606E510224C82A4D009E743E /* Test2ViewController.h */,
 				606E510624C82A4E009E743E /* Test2ViewController.m */,
+				603C84DD24C941B60078BE6B /* Test2Swift.swift */,
 				606E50F424C829E5009E743E /* Test2Assets.xcassets */,
 				606E50F924C829E5009E743E /* Info.plist */,
+				603C84D824C9419C0078BE6B /* Test2-Bridging-Header.h */,
 			);
 			path = Test2;
 			sourceTree = "<group>";
@@ -106,6 +111,7 @@
 				TargetAttributes = {
 					606E50E424C829E4009E743E = {
 						CreatedOnToolsVersion = 11.3.1;
+						LastSwiftMigration = 1130;
 					};
 				};
 			};
@@ -146,6 +152,7 @@
 			files = (
 				606E510D24C82A4E009E743E /* Test2ViewController.m in Sources */,
 				606E510B24C82A4E009E743E /* Test2View.m in Sources */,
+				603C84DE24C941B60078BE6B /* Test2Swift.swift in Sources */,
 				606E510C24C82A4E009E743E /* Test2CusView.m in Sources */,
 				606E510E24C82A4E009E743E /* Test2CusViewController.m in Sources */,
 			);
@@ -268,6 +275,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = Test2/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
@@ -277,6 +285,9 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.claris.Test2;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "Test2/Test2-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -285,6 +296,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = Test2/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
@@ -294,6 +306,8 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.claris.Test2;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "Test2/Test2-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;

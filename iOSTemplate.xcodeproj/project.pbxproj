@@ -36,6 +36,7 @@
 		602B1C4F24BD51F4008C0F3D /* JFBatchRequest.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C3524BD51F4008C0F3D /* JFBatchRequest.m */; };
 		602B1C5224BD7F3C008C0F3D /* NSObject+Debounce.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C5124BD7F3C008C0F3D /* NSObject+Debounce.m */; };
 		602B1C5524BD8011008C0F3D /* RSFileManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C5424BD8011008C0F3D /* RSFileManager.m */; };
+		603C84E124C941F20078BE6B /* SecondViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 603C84E024C941F20078BE6B /* SecondViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -101,6 +102,8 @@
 		602B1C5124BD7F3C008C0F3D /* NSObject+Debounce.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = "NSObject+Debounce.m"; path = "iOSTemplate/Pubilc/Expand/NSObject+Debounce.m"; sourceTree = SOURCE_ROOT; };
 		602B1C5324BD8011008C0F3D /* RSFileManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RSFileManager.h; sourceTree = "<group>"; };
 		602B1C5424BD8011008C0F3D /* RSFileManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RSFileManager.m; sourceTree = "<group>"; };
+		603C84DF24C941F10078BE6B /* iOSTemplate-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "iOSTemplate-Bridging-Header.h"; sourceTree = "<group>"; };
+		603C84E024C941F20078BE6B /* SecondViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondViewController.swift; sourceTree = "<group>"; };
 		65AF3E2359203E9DEF315002 /* Pods_iOSTemplate.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_iOSTemplate.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D075FD4A5894A7899712E454 /* Pods-iOSTemplate.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iOSTemplate.debug.xcconfig"; path = "Target Support Files/Pods-iOSTemplate/Pods-iOSTemplate.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -149,11 +152,13 @@
 				602B1BEE24BD5184008C0F3D /* SceneDelegate.m */,
 				602B1BF024BD5184008C0F3D /* ViewController.h */,
 				602B1BF124BD5184008C0F3D /* ViewController.m */,
+				603C84E024C941F20078BE6B /* SecondViewController.swift */,
 				602B1BF324BD5184008C0F3D /* Main.storyboard */,
 				602B1BF624BD5186008C0F3D /* Assets.xcassets */,
 				602B1BF824BD5186008C0F3D /* LaunchScreen.storyboard */,
 				602B1BFB24BD5186008C0F3D /* Info.plist */,
 				602B1BFC24BD5186008C0F3D /* main.m */,
+				603C84DF24C941F10078BE6B /* iOSTemplate-Bridging-Header.h */,
 			);
 			path = iOSTemplate;
 			sourceTree = "<group>";
@@ -333,6 +338,7 @@
 				TargetAttributes = {
 					602B1BE624BD5183008C0F3D = {
 						CreatedOnToolsVersion = 11.3.1;
+						LastSwiftMigration = 1130;
 					};
 				};
 			};
@@ -437,6 +443,7 @@
 				602B1C4224BD51F4008C0F3D /* UIScrollView+RSRefresh.m in Sources */,
 				602B1C3E24BD51F4008C0F3D /* UITableView+TGAddition.m in Sources */,
 				602B1C4A24BD51F4008C0F3D /* TGBaseCollectionAdapter.m in Sources */,
+				603C84E124C941F20078BE6B /* SecondViewController.swift in Sources */,
 				602B1C5224BD7F3C008C0F3D /* NSObject+Debounce.m in Sources */,
 				602B1C5524BD8011008C0F3D /* RSFileManager.m in Sources */,
 				602B1C4924BD51F4008C0F3D /* TGPageModel.m in Sources */,
@@ -596,7 +603,9 @@
 			baseConfigurationReference = D075FD4A5894A7899712E454 /* Pods-iOSTemplate.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
+				DEFINES_MODULE = YES;
 				GCC_PREFIX_HEADER = "$(SRCROOT)/iOSTemplate/PrefixHeader.pch";
 				INFOPLIST_FILE = iOSTemplate/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
@@ -606,6 +615,9 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.claris.iOSTemplate;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "iOSTemplate/iOSTemplate-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -615,7 +627,9 @@
 			baseConfigurationReference = 0C7E03716DF0E02B22A86D77 /* Pods-iOSTemplate.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
+				DEFINES_MODULE = YES;
 				GCC_PREFIX_HEADER = "$(SRCROOT)/iOSTemplate/PrefixHeader.pch";
 				INFOPLIST_FILE = iOSTemplate/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
@@ -625,6 +639,8 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.claris.iOSTemplate;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "iOSTemplate/iOSTemplate-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;

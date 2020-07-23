@@ -7,6 +7,8 @@
 //
 
 #import "ViewController.h"
+#import <iOSTemplate-Swift.h>
+#import <Test2/Test2-Swift.h>
 
 @interface ViewController ()
 
@@ -16,8 +18,15 @@
 
 - (void)viewDidLoad {
     [super viewDidLoad];
-    // Do any additional setup after loading the view.
+    Test2Swift *sw = [[Test2Swift alloc] initWithFrame:CGRectMake(100, 100, 100, 100)];
+    sw.backgroundColor = [UIColor redColor];
+    [sw testObjcFun];
+    [self.view addSubview:sw];
 }
 
+- (IBAction)buttonAction:(id)sender {
+    SecondViewController *vc = [[SecondViewController alloc] init];
+    [self.navigationController pushViewController:vc animated:YES];
+}
 
 @end
