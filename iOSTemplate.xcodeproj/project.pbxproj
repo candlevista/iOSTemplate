@@ -37,6 +37,8 @@
 		602B1C5224BD7F3C008C0F3D /* NSObject+Debounce.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C5124BD7F3C008C0F3D /* NSObject+Debounce.m */; };
 		602B1C5524BD8011008C0F3D /* RSFileManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1C5424BD8011008C0F3D /* RSFileManager.m */; };
 		603C84E124C941F20078BE6B /* SecondViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 603C84E024C941F20078BE6B /* SecondViewController.swift */; };
+		607895C924CAAB67007ED5E4 /* RootClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607895C724CAAB67007ED5E4 /* RootClass.swift */; };
+		607895CA24CAAB67007ED5E4 /* Phone.swift in Sources */ = {isa = PBXBuildFile; fileRef = 607895C824CAAB67007ED5E4 /* Phone.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -104,6 +106,8 @@
 		602B1C5424BD8011008C0F3D /* RSFileManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RSFileManager.m; sourceTree = "<group>"; };
 		603C84DF24C941F10078BE6B /* iOSTemplate-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "iOSTemplate-Bridging-Header.h"; sourceTree = "<group>"; };
 		603C84E024C941F20078BE6B /* SecondViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondViewController.swift; sourceTree = "<group>"; };
+		607895C724CAAB67007ED5E4 /* RootClass.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RootClass.swift; sourceTree = "<group>"; };
+		607895C824CAAB67007ED5E4 /* Phone.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Phone.swift; sourceTree = "<group>"; };
 		65AF3E2359203E9DEF315002 /* Pods_iOSTemplate.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_iOSTemplate.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D075FD4A5894A7899712E454 /* Pods-iOSTemplate.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iOSTemplate.debug.xcconfig"; path = "Target Support Files/Pods-iOSTemplate/Pods-iOSTemplate.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -143,22 +147,22 @@
 			children = (
 				602B1BEA24BD5184008C0F3D /* AppDelegate.h */,
 				602B1BEB24BD5184008C0F3D /* AppDelegate.m */,
+				602B1BF624BD5186008C0F3D /* Assets.xcassets */,
 				602B1C1F24BD51F3008C0F3D /* Base */,
+				602B1BFB24BD5186008C0F3D /* Info.plist */,
+				603C84DF24C941F10078BE6B /* iOSTemplate-Bridging-Header.h */,
+				602B1BF824BD5186008C0F3D /* LaunchScreen.storyboard */,
+				602B1BFC24BD5186008C0F3D /* main.m */,
+				602B1BF324BD5184008C0F3D /* Main.storyboard */,
 				602B1C3624BD51F4008C0F3D /* Marco */,
+				607895C424CA84C9007ED5E4 /* Module */,
 				602B1C0324BD51F1008C0F3D /* PrefixHeader.pch */,
 				602B1C0424BD51F1008C0F3D /* Pubilc */,
-				602B1C0E24BD51F2008C0F3D /* Utils */,
 				602B1BED24BD5184008C0F3D /* SceneDelegate.h */,
 				602B1BEE24BD5184008C0F3D /* SceneDelegate.m */,
+				602B1C0E24BD51F2008C0F3D /* Utils */,
 				602B1BF024BD5184008C0F3D /* ViewController.h */,
 				602B1BF124BD5184008C0F3D /* ViewController.m */,
-				603C84E024C941F20078BE6B /* SecondViewController.swift */,
-				602B1BF324BD5184008C0F3D /* Main.storyboard */,
-				602B1BF624BD5186008C0F3D /* Assets.xcassets */,
-				602B1BF824BD5186008C0F3D /* LaunchScreen.storyboard */,
-				602B1BFB24BD5186008C0F3D /* Info.plist */,
-				602B1BFC24BD5186008C0F3D /* main.m */,
-				603C84DF24C941F10078BE6B /* iOSTemplate-Bridging-Header.h */,
 			);
 			path = iOSTemplate;
 			sourceTree = "<group>";
@@ -285,6 +289,32 @@
 				602B1C3724BD51F4008C0F3D /* TGUtilsMarco.h */,
 			);
 			path = Marco;
+			sourceTree = "<group>";
+		};
+		607895C424CA84C9007ED5E4 /* Module */ = {
+			isa = PBXGroup;
+			children = (
+				607895C624CA84DF007ED5E4 /* Model */,
+				607895C524CA84D6007ED5E4 /* Controller */,
+			);
+			path = Module;
+			sourceTree = "<group>";
+		};
+		607895C524CA84D6007ED5E4 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				603C84E024C941F20078BE6B /* SecondViewController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		607895C624CA84DF007ED5E4 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				607895C824CAAB67007ED5E4 /* Phone.swift */,
+				607895C724CAAB67007ED5E4 /* RootClass.swift */,
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 		AA32B7E58641A799049BCBBA /* Frameworks */ = {
@@ -441,6 +471,7 @@
 				602B1C4824BD51F4008C0F3D /* TGBaseNavigationController.m in Sources */,
 				602B1C4E24BD51F4008C0F3D /* JFBaseRequest.m in Sources */,
 				602B1C4224BD51F4008C0F3D /* UIScrollView+RSRefresh.m in Sources */,
+				607895CA24CAAB67007ED5E4 /* Phone.swift in Sources */,
 				602B1C3E24BD51F4008C0F3D /* UITableView+TGAddition.m in Sources */,
 				602B1C4A24BD51F4008C0F3D /* TGBaseCollectionAdapter.m in Sources */,
 				603C84E124C941F20078BE6B /* SecondViewController.swift in Sources */,
@@ -450,6 +481,7 @@
 				602B1BF224BD5184008C0F3D /* ViewController.m in Sources */,
 				602B1C4524BD51F4008C0F3D /* RSUtilsMethod.m in Sources */,
 				602B1C4724BD51F4008C0F3D /* TGBaseViewController.m in Sources */,
+				607895C924CAAB67007ED5E4 /* RootClass.swift in Sources */,
 				602B1C4B24BD51F4008C0F3D /* TGBaseTableAdapter.m in Sources */,
 				602B1C4624BD51F4008C0F3D /* RSHUD.m in Sources */,
 				602B1BEC24BD5184008C0F3D /* AppDelegate.m in Sources */,

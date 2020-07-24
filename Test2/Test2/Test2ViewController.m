@@ -25,4 +25,9 @@
     NSLog(@"Test2ViewController");
 }
 
+- (BOOL)dddddad {
+    NSLog(@"");
+    return NO;
+}
+
 @end

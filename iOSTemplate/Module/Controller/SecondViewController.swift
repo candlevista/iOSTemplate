@@ -8,17 +8,22 @@
 
 import UIKit
 import Test2
+import SwiftyJSON
 
-class SecondViewController: UIViewController {
+class SecondViewController: TGBaseViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-
+        
         view.backgroundColor = .white
         let sw = Test2Swift(frame: CGRect(x: 100, y: 100, width: 100, height: 100))
         sw.testFun()
         view.addSubview(sw)
         
+        navigationBar.titleLabel.text = "2222222"
+        
+        let ad = RootClass(fromJson: JSON(arrayLiteral: ""))
+        ad.aaaaa()
     }
     
 
@@ -32,4 +37,10 @@ class SecondViewController: UIViewController {
     }
     */
 
+}
+
+extension RootClass {
+    func aaaaa() {
+        print("aaaaaa")
+    }
 }

@@ -30,6 +30,7 @@ PODS:
   - ReactiveCocoa/UI (2.5):
     - ReactiveCocoa/Core
   - Resource (1.0.0)
+  - SwiftyJSON (4.3.0)
   - Test2 (1.0.0):
     - Masonry
   - YBAttributeTextTapAction (3.0.3)
@@ -53,6 +54,7 @@ DEPENDENCIES:
   - MJRefresh
   - ReactiveCocoa (~> 2.5)
   - Resource (from `./Resource`)
+  - SwiftyJSON (~> 4.0)
   - Test2 (from `./Test2`)
   - YBAttributeTextTapAction
   - Yoga
@@ -76,6 +78,7 @@ SPEC REPOS:
     - MBProgressHUD
     - MJRefresh
     - ReactiveCocoa
+    - SwiftyJSON
     - YBAttributeTextTapAction
     - Yoga
     - YogaKit
@@ -104,6 +107,7 @@ SPEC CHECKSUMS:
   MJRefresh: 53e3e3219f204425ee6d3e62e8733d3295944cd6
   ReactiveCocoa: e2db045570aa97c695e7aa97c2bcab222ae51f4a
   Resource: 609c7dbcfec46b835f358a40e29aac944083a25e
+  SwiftyJSON: 6faa0040f8b59dead0ee07436cbf76b73c08fd08
   Test2: 75b1a00f865ed0cb17fea67c3cef0181740c06aa
   YBAttributeTextTapAction: b7e61f0265b5673e7ce7bad7319e8eff9e209a2b
   Yoga: cff67a400f6b74dc38eb0bad4f156673d9aa980c
@@ -111,6 +115,6 @@ SPEC CHECKSUMS:
   YTKNetwork: 0587ce85fda2e2c591405089cc9aaa61649aa5ed
   YYKit: 7cda43304a8dc3696c449041e2cb3107b4e236e7
 
-PODFILE CHECKSUM: df54a56d3d54d62207a7797d725157e8180c8636
+PODFILE CHECKSUM: ec8ca37348971678b2d07324e4af68996b0cd844
 
 COCOAPODS: 1.9.3

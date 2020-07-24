@@ -22,7 +22,9 @@ targetsArray.each do |t|
     pod 'Yoga'
     pod 'YogaKit'
     pod 'IGListKit', '~> 4.0.0'
-    pod 'Test2',    :path => './Test2'
-    pod 'Resource',    :path => './Resource'
+    pod 'SwiftyJSON', '~> 4.0'
+    
+    pod 'Test2',      :path => './Test2',     :inhibit_warnings => false
+    pod 'Resource',   :path => './Resource',  :inhibit_warnings => false
   end
 end

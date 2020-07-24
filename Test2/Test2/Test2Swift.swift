@@ -20,6 +20,7 @@ public class Test2Swift: UIView {
     }
     
     public func testFun() {
+        let kkk = "dadada"
         
     }
     
