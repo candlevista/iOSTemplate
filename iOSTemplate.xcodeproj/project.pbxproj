@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		336253BD30954491A21B2A26 /* Pods_iOSTemplate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65AF3E2359203E9DEF315002 /* Pods_iOSTemplate.framework */; };
+		4F51227424CDBE54000D7398 /* RSCommonExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F51227324CDBE54000D7398 /* RSCommonExtension.swift */; };
 		602B1BEC24BD5184008C0F3D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1BEB24BD5184008C0F3D /* AppDelegate.m */; };
 		602B1BEF24BD5184008C0F3D /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1BEE24BD5184008C0F3D /* SceneDelegate.m */; };
 		602B1BF224BD5184008C0F3D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1BF124BD5184008C0F3D /* ViewController.m */; };
@@ -43,6 +44,7 @@
 
 /* Begin PBXFileReference section */
 		0C7E03716DF0E02B22A86D77 /* Pods-iOSTemplate.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iOSTemplate.release.xcconfig"; path = "Target Support Files/Pods-iOSTemplate/Pods-iOSTemplate.release.xcconfig"; sourceTree = "<group>"; };
+		4F51227324CDBE54000D7398 /* RSCommonExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RSCommonExtension.swift; sourceTree = "<group>"; };
 		602B1BE724BD5183008C0F3D /* iOSTemplate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSTemplate.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		602B1BEA24BD5184008C0F3D /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		602B1BEB24BD5184008C0F3D /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -218,6 +220,7 @@
 				602B1C1424BD51F2008C0F3D /* UIScrollView+RSRefresh.m */,
 				602B1C1924BD51F2008C0F3D /* UIViewController+RSAlertVC.h */,
 				602B1C1224BD51F2008C0F3D /* UIViewController+RSAlertVC.m */,
+				4F51227324CDBE54000D7398 /* RSCommonExtension.swift */,
 			);
 			path = Expand;
 			sourceTree = "<group>";
@@ -491,6 +494,7 @@
 				602B1BFD24BD5186008C0F3D /* main.m in Sources */,
 				602B1C3F24BD51F4008C0F3D /* TGEmptyView.m in Sources */,
 				602B1C4024BD51F4008C0F3D /* UIViewController+RSAlertVC.m in Sources */,
+				4F51227424CDBE54000D7398 /* RSCommonExtension.swift in Sources */,
 				602B1BEF24BD5184008C0F3D /* SceneDelegate.m in Sources */,
 				602B1C4C24BD51F4008C0F3D /* TGBaseNavigationBar.m in Sources */,
 				602B1C4124BD51F4008C0F3D /* NSString+RSAddition.m in Sources */,
@@ -640,7 +644,7 @@
 				DEFINES_MODULE = YES;
 				GCC_PREFIX_HEADER = "$(SRCROOT)/iOSTemplate/PrefixHeader.pch";
 				INFOPLIST_FILE = iOSTemplate/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -664,7 +668,7 @@
 				DEFINES_MODULE = YES;
 				GCC_PREFIX_HEADER = "$(SRCROOT)/iOSTemplate/PrefixHeader.pch";
 				INFOPLIST_FILE = iOSTemplate/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

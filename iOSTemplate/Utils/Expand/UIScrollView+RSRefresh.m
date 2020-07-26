@@ -9,7 +9,7 @@
 
 @implementation UIScrollView (RSRefresh)
 
-- (void)rs_addHeaderRefresh:(MJRefreshComponentRefreshingBlock)headerBlock {
+- (void)rs_addHeaderRefresh:(MJRefreshComponentAction)headerBlock {
     if (!self.mj_header && headerBlock) {
         MJRefreshNormalHeader *header = [MJRefreshNormalHeader headerWithRefreshingBlock:headerBlock];
         [[header lastUpdatedTimeLabel] setHidden:YES];
@@ -19,7 +19,7 @@
     }
 }
 
-- (void)rs_addFooterRefresh:(MJRefreshComponentRefreshingBlock)footerBlock {
+- (void)rs_addFooterRefresh:(MJRefreshComponentAction)footerBlock {
     if (!self.mj_footer && footerBlock) {
         MJRefreshAutoNormalFooter *footer = [MJRefreshAutoNormalFooter footerWithRefreshingBlock:footerBlock];
         footer.stateLabel.textColor = [UIColor color999];

@@ -24,6 +24,7 @@ class SecondViewController: TGBaseViewController {
         
         let ad = RootClass(fromJson: JSON(arrayLiteral: ""))
         ad.aaaaa()
+        view.backgroundColor = UIColor(hex: 0x333333)        
     }
     
 

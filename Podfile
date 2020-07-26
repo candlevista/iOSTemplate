@@ -1,4 +1,4 @@
-platform :ios, '9.0'
+platform :ios, '10.0'
 use_frameworks!
 inhibit_all_warnings!
 
@@ -18,9 +18,9 @@ targetsArray.each do |t|
     pod 'YBAttributeTextTapAction'
     pod 'ReactiveCocoa', '~> 2.5'
     pod 'iCarousel'
-    pod 'EasyReact'
-    pod 'Yoga'
-    pod 'YogaKit'
+    # pod 'EasyReact'
+    # pod 'Yoga'
+    # pod 'YogaKit'
     pod 'IGListKit', '~> 4.0.0'
     pod 'SwiftyJSON', '~> 4.0'
     

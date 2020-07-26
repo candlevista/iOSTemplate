@@ -10,7 +10,7 @@
 
 @interface UIScrollView (RSRefresh)
 
-- (void)rs_addHeaderRefresh:(MJRefreshComponentRefreshingBlock)headerBlock;
-- (void)rs_addFooterRefresh:(MJRefreshComponentRefreshingBlock)footerBlock;
+- (void)rs_addHeaderRefresh:(MJRefreshComponentAction)headerBlock;
+- (void)rs_addFooterRefresh:(MJRefreshComponentAction)footerBlock;
 
 @end
