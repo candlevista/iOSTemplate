@@ -3,3 +3,4 @@
 //
 
 #import "TGBaseViewController.h"
+#import "RSMultipleCellProtocol.h"

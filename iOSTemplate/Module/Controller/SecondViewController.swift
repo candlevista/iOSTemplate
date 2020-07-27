@@ -24,20 +24,15 @@ class SecondViewController: TGBaseViewController {
         
         let ad = RootClass(fromJson: JSON(arrayLiteral: ""))
         ad.aaaaa()
-        view.backgroundColor = UIColor(hex: 0x333333)        
+        view.backgroundColor = UIColor.hex(0x999999)
+        
+        let label = UILabel()
+        view.addSubview(label)
+        label.font = UIFont.bold(13)
+        label.textColor = UIColor.rgba(13, 15, 17, 1)
+        
+        UserDefaults.saveValue(value: "", key: "kkk")
     }
-    
-
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
-    }
-    */
-
 }
 
 extension RootClass {
@@ -45,3 +40,17 @@ extension RootClass {
         print("aaaaaa")
     }
 }
+
+//extension SecondViewController: UITableViewDelegate, UITableViewDataSource {
+//    typealias ProtocolCell = UITableViewCell & RSMultipleCellProtocol
+//
+//    func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
+//        return 3
+//    }
+//
+//    func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+//        let cell = tableView.dequeueReusableCell(withIdentifier: "", for: indexPath) as! ProtocolCell
+//        cell.setModel("")
+//        return cell
+//    }
+//}
