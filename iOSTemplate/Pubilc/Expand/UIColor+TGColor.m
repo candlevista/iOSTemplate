@@ -10,16 +10,26 @@
 
 @implementation UIColor (TGColor)
 
-+ (UIColor *)color333 {
-    return [UIColor colorWithHexString:@"0x333333"];
++ (UIColor *)hex:(NSString *)hex {
+    return [UIColor colorWithHexString:hex];
 }
 
-+ (UIColor *)colorF1 {
-    return [UIColor colorWithHexString:@"0xF1F1F1"];
++ (UIColor *)r:(CGFloat)red g:(CGFloat)green b:(CGFloat)blue a:(CGFloat)alpha {
+    return [UIColor colorWithRed:red/255.0 green:green/255.0 blue:blue/255.0 alpha:alpha];
 }
 
-+ (UIColor *)color999 {
-    return [UIColor colorWithHexString:@"0x999999"];
++ (UIColor *)light:(UIColor *)light dark:(UIColor *)dark {
+    if (@available(iOS 13.0, *)) {
+        return [UIColor colorWithDynamicProvider:^UIColor * _Nonnull(UITraitCollection * _Nonnull traitCollection) {
+            if (traitCollection.userInterfaceStyle == UIUserInterfaceStyleDark) {
+                return dark;
+            } else {
+                return light;
+            }
+        }];
+    } else {
+        return light;
+    }
 }
 
 @end

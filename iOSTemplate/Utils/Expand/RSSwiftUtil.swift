@@ -30,8 +30,21 @@ extension UIColor {
         let red = r / 255.0
         let green = g / 255.0
         let blue = b / 255.0
-        let alpha = a / 255.0
-        return UIColor(red: red, green: green, blue: blue, alpha: alpha)
+        return UIColor(red: red, green: green, blue: blue, alpha: a)
+    }
+    
+    static func dynamic(light: UIColor, dark: UIColor) -> UIColor {
+        if #available(iOS 13.0, *) {
+            return UIColor { (traitCollection) -> UIColor in
+                if traitCollection.userInterfaceStyle == .dark {
+                    return dark
+                } else {
+                    return light
+                }
+            }
+        } else {
+            return light
+        }
     }
 }
 

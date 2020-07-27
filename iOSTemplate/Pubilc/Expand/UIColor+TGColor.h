@@ -12,9 +12,9 @@ NS_ASSUME_NONNULL_BEGIN
 
 @interface UIColor (TGColor)
 
-+ (UIColor *)color333;
-+ (UIColor *)colorF1;
-+ (UIColor *)color999;
++ (UIColor *)hex:(NSString *)hex;
++ (UIColor *)r:(CGFloat)red g:(CGFloat)green b:(CGFloat)blue a:(CGFloat)alpha;
++ (UIColor *)light:(UIColor *)light dark:(UIColor *)dark;
 
 @end
 
