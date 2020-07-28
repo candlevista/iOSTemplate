@@ -108,7 +108,7 @@
         make.height.mas_equalTo(20);
     }];
     textLabel.textAlignment = NSTextAlignmentCenter;
-    textLabel.textColor = [UIColor color333];
+    textLabel.textColor = [UIColor hex:@"333333"];
     textLabel.font = TGFontWithSize(14);
     self.textLabel = textLabel;
 }
@@ -162,7 +162,7 @@
         make.height.mas_equalTo(20);
     }];
     textLabel.textAlignment = NSTextAlignmentCenter;
-    textLabel.textColor = [UIColor color999];
+    textLabel.textColor = [UIColor hex:@"999999"];
     textLabel.font = TGFontWithSize(12);
     self.textLabel = textLabel;
     

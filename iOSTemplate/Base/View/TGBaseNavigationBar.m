@@ -36,7 +36,7 @@
         make.height.mas_equalTo(17);
         make.centerX.equalTo(self);
     }];
-    titleLabel.textColor = [UIColor color333];
+    titleLabel.textColor = [UIColor hex:@"333333"];
     titleLabel.font = TGFontWithSize(17);
     titleLabel.textAlignment = NSTextAlignmentCenter;
     self.titleLabel = titleLabel;
@@ -47,7 +47,7 @@
         make.left.bottom.right.mas_equalTo(0);
         make.height.mas_equalTo(1);
     }];
-    bottomLine.backgroundColor = [UIColor colorF1];
+    bottomLine.backgroundColor = [UIColor hex:@"f1f1f1"];
     self.bottomLine = bottomLine;
 }
 

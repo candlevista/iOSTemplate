@@ -11,7 +11,7 @@
 @implementation UITableView (TGAddition)
 
 - (void)tg_listStyle {
-    self.separatorColor = [UIColor colorF1];
+    self.separatorColor = [UIColor hex:@"f1f1f1"];
     self.backgroundColor = [UIColor whiteColor];
     self.tableFooterView = [UIView new];
     self.layoutMargins = UIEdgeInsetsMake(0, 20*kScreenWidthRate, 0, 20*kScreenWidthRate);

@@ -138,3 +138,9 @@ func callTel(_ phone: String) {
     }
     UIApplication.shared.open(url, options: [:], completionHandler: nil)
 }
+
+func JJSPrint(_ items: Any..., separator: String = " ", terminator: String = "\n") {
+    #if DEBUG
+    print(items, separator, terminator)
+    #endif
+}

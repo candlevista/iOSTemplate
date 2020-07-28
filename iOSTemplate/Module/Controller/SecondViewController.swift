@@ -32,6 +32,8 @@ class SecondViewController: TGBaseViewController {
         label.textColor = UIColor.rgba(13, 15, 17, 1)
         
         UserDefaults.saveValue(value: "", key: "kkk")
+        
+        JJSPrint("dddadadad")
     }
 }
 
