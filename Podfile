@@ -1,3 +1,5 @@
+source 'https://github.com/CocoaPods/Specs.git'
+
 platform :ios, '10.0'
 use_frameworks!
 inhibit_all_warnings!
@@ -18,6 +20,7 @@ targetsArray.each do |t|
     pod 'YBAttributeTextTapAction'
     pod 'ReactiveCocoa', '~> 2.5'
     pod 'iCarousel'
+    pod 'SDWebImage', '~> 5.0'
     # pod 'EasyReact'
     # pod 'Yoga'
     # pod 'YogaKit'

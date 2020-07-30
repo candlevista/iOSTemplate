@@ -9,6 +9,7 @@
 import UIKit
 import Test2
 import SwiftyJSON
+import SDWebImage
 
 class SecondViewController: TGBaseViewController {
 
@@ -34,6 +35,12 @@ class SecondViewController: TGBaseViewController {
         UserDefaults.saveValue(value: "", key: "kkk")
         
         JJSPrint("dddadadad")
+        
+        let imv = UIImageView()
+        imv.sd_setImage(with: nil) { [unowned self] (image, error, cacheType, url)  in
+            
+        }
+        
     }
 }
 

@@ -22,6 +22,9 @@
     sw.backgroundColor = [UIColor redColor];
     [sw testObjcFun];
     [self.view addSubview:sw];
+    
+    NSProgress *progress;
+    [progress cancel];
 }
 
 - (IBAction)buttonAction:(id)sender {

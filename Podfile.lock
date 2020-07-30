@@ -23,6 +23,9 @@ PODS:
   - ReactiveCocoa/UI (2.5):
     - ReactiveCocoa/Core
   - Resource (1.0.0)
+  - SDWebImage (5.8.0):
+    - SDWebImage/Core (= 5.8.0)
+  - SDWebImage/Core (5.8.0)
   - SwiftyJSON (4.3.0)
   - Test2 (1.0.0):
     - Masonry
@@ -43,6 +46,7 @@ DEPENDENCIES:
   - MJRefresh
   - ReactiveCocoa (~> 2.5)
   - Resource (from `./Resource`)
+  - SDWebImage (~> 5.0)
   - SwiftyJSON (~> 4.0)
   - Test2 (from `./Test2`)
   - YBAttributeTextTapAction
@@ -50,6 +54,8 @@ DEPENDENCIES:
   - YYKit
 
 SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - SDWebImage
   trunk:
     - AFNetworking
     - DZNEmptyDataSet
@@ -84,12 +90,13 @@ SPEC CHECKSUMS:
   MJRefresh: 53e3e3219f204425ee6d3e62e8733d3295944cd6
   ReactiveCocoa: e2db045570aa97c695e7aa97c2bcab222ae51f4a
   Resource: 609c7dbcfec46b835f358a40e29aac944083a25e
+  SDWebImage: 84000f962cbfa70c07f19d2234cbfcf5d779b5dc
   SwiftyJSON: 6faa0040f8b59dead0ee07436cbf76b73c08fd08
   Test2: 75b1a00f865ed0cb17fea67c3cef0181740c06aa
   YBAttributeTextTapAction: b7e61f0265b5673e7ce7bad7319e8eff9e209a2b
   YTKNetwork: 0587ce85fda2e2c591405089cc9aaa61649aa5ed
   YYKit: 7cda43304a8dc3696c449041e2cb3107b4e236e7
 
-PODFILE CHECKSUM: 9e983038d8d307ee9a7d96102a49a5b4a6c622bf
+PODFILE CHECKSUM: c2f18fb6046e725c18281113d04548211f70343e
 
 COCOAPODS: 1.9.3
