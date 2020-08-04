@@ -7,14 +7,14 @@
 //
 
 import Foundation
-import SwiftyJSON
+//import SwiftyJSON
 
-func kErrorMsg(_ target: JSON, _ placeholder: String = "") -> String {
-    if (target["errorMsg"].string != nil) {
-        return target["errorMsg"].stringValue
-    } else if (target.string != nil) {
-        return target.stringValue
-    } else {
-        return placeholder
-    }
-}
+//func kErrorMsg(_ target: JSON, _ placeholder: String = "") -> String {
+//    if (target["errorMsg"].string != nil) {
+//        return target["errorMsg"].stringValue
+//    } else if (target.string != nil) {
+//        return target.stringValue
+//    } else {
+//        return placeholder
+//    }
+//}

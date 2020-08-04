@@ -2,6 +2,9 @@
 <Workspace
    version = "1.0">
    <FileRef
+      location = "group:JJSPods/JJSPods.xcodeproj">
+   </FileRef>
+   <FileRef
       location = "group:Resource/Resource.xcodeproj">
    </FileRef>
    <FileRef

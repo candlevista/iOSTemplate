@@ -18,7 +18,7 @@
 
 - (void)viewDidLoad {
     [super viewDidLoad];
-    self.lllll = [[UIView alloc] init];    
+    self.lllll = [[UIView alloc] init];
 }
 
 - (void)adddddddddd {

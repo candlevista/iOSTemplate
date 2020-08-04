@@ -12,5 +12,6 @@ Pod::Spec.new do |s|
   s.source_files = 'Test2/*.{h,m,swift}'  # 当前平级目录下的所有.m和.h文件
   s.resources    = "Test2/*.{xib,bundle,storyboard,html,css,js}" # 加上xcassets会无法编译
   s.dependency 'Masonry'  # 是否要需要其他库的支持
+  #s.dependency 'JJSPods'  # 是否要需要其他库的支持
   s.swift_versions = ['5.0', '5.1', '5.2']
 end

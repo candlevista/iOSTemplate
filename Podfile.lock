@@ -12,6 +12,7 @@ PODS:
   - IGListKit (4.0.0):
     - IGListDiffKit (= 4.0.0)
   - IQKeyboardManager (6.5.5)
+  - JJSPods (1.0.0)
   - Masonry (1.1.0)
   - MBProgressHUD (1.2.0)
   - MJRefresh (3.4.3)
@@ -41,6 +42,7 @@ DEPENDENCIES:
   - iCarousel
   - IGListKit (~> 4.0.0)
   - IQKeyboardManager
+  - JJSPods (from `./JJSPods`)
   - Masonry
   - MBProgressHUD
   - MJRefresh
@@ -55,11 +57,12 @@ DEPENDENCIES:
 
 SPEC REPOS:
   https://github.com/CocoaPods/Specs.git:
-    - SDWebImage
-  trunk:
-    - AFNetworking
     - DZNEmptyDataSet
     - iCarousel
+    - SDWebImage
+    - SwiftyJSON
+  trunk:
+    - AFNetworking
     - IGListDiffKit
     - IGListKit
     - IQKeyboardManager
@@ -67,12 +70,13 @@ SPEC REPOS:
     - MBProgressHUD
     - MJRefresh
     - ReactiveCocoa
-    - SwiftyJSON
     - YBAttributeTextTapAction
     - YTKNetwork
     - YYKit
 
 EXTERNAL SOURCES:
+  JJSPods:
+    :path: "./JJSPods"
   Resource:
     :path: "./Resource"
   Test2:
@@ -85,6 +89,7 @@ SPEC CHECKSUMS:
   IGListDiffKit: 665d6cf43ce726e676013db9c7d6c4294259b6b2
   IGListKit: fd5a5d21935298f5849fa49d426843cff97b77c7
   IQKeyboardManager: 3a8b9e603f8b0eeaf5f096a1f2b2cfcf121992ef
+  JJSPods: 2d9a626f1de110eaf891a83940cb36fac8b496d6
   Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
   MBProgressHUD: 3ee5efcc380f6a79a7cc9b363dd669c5e1ae7406
   MJRefresh: 53e3e3219f204425ee6d3e62e8733d3295944cd6
@@ -97,6 +102,6 @@ SPEC CHECKSUMS:
   YTKNetwork: 0587ce85fda2e2c591405089cc9aaa61649aa5ed
   YYKit: 7cda43304a8dc3696c449041e2cb3107b4e236e7
 
-PODFILE CHECKSUM: c2f18fb6046e725c18281113d04548211f70343e
+PODFILE CHECKSUM: b5420e3b2de3f0bd030b0ecb73831de93df1dbcc
 
 COCOAPODS: 1.9.3

@@ -23,8 +23,8 @@ class SecondViewController: TGBaseViewController {
         
         navigationBar.titleLabel.text = "2222222"
         
-        let ad = RootClass(fromJson: JSON(arrayLiteral: ""))
-        ad.aaaaa()
+//        let ad = RootClass(fromJson: JSON(arrayLiteral: ""))
+//        ad.aaaaa()
         view.backgroundColor = UIColor.hex(0x999999)
         
         let label = UILabel()

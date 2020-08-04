@@ -29,5 +29,6 @@ targetsArray.each do |t|
     
     pod 'Test2',      :path => './Test2',     :inhibit_warnings => false
     pod 'Resource',   :path => './Resource',  :inhibit_warnings => false
+    pod 'JJSPods',    :path => './JJSPods'
   end
 end
