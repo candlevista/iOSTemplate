@@ -10,6 +10,7 @@ import UIKit
 import Test2
 import SwiftyJSON
 import SDWebImage
+import JJSPods
 
 class SecondViewController: TGBaseViewController {
 

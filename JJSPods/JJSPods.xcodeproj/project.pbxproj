@@ -6,8 +6,28 @@
 	objectVersion = 50;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		608A5A7924DCF1B4007B375E /* SwiftPods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608A5A7824DCF1B4007B375E /* SwiftPods.swift */; };
+		608A5A7C24DCF1C2007B375E /* OCPods.m in Sources */ = {isa = PBXBuildFile; fileRef = 608A5A7B24DCF1C2007B375E /* OCPods.m */; };
+		608A5A7F24DD24BF007B375E /* OCPods2.m in Sources */ = {isa = PBXBuildFile; fileRef = 608A5A7E24DD24BF007B375E /* OCPods2.m */; };
+		608A5B3B24DD4EE9007B375E /* OCPods3.m in Sources */ = {isa = PBXBuildFile; fileRef = 608A5B3A24DD4EE9007B375E /* OCPods3.m */; };
+		608A5B6A24DD4FF2007B375E /* OCPodView.m in Sources */ = {isa = PBXBuildFile; fileRef = 608A5B6924DD4FF2007B375E /* OCPodView.m */; };
+		608A5BC424DD55D6007B375E /* SwiftPods2.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608A5BC324DD55D6007B375E /* SwiftPods2.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		60751E9F24D8F94C003D9EA9 /* JJSPods.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JJSPods.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		608A5A7724DCF1B4007B375E /* JJSPods-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "JJSPods-Bridging-Header.h"; sourceTree = "<group>"; };
+		608A5A7824DCF1B4007B375E /* SwiftPods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftPods.swift; sourceTree = "<group>"; };
+		608A5A7A24DCF1C2007B375E /* OCPods.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OCPods.h; sourceTree = "<group>"; };
+		608A5A7B24DCF1C2007B375E /* OCPods.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OCPods.m; sourceTree = "<group>"; };
+		608A5A7D24DD24BF007B375E /* OCPods2.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OCPods2.h; sourceTree = "<group>"; };
+		608A5A7E24DD24BF007B375E /* OCPods2.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OCPods2.m; sourceTree = "<group>"; };
+		608A5B3924DD4EE9007B375E /* OCPods3.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OCPods3.h; sourceTree = "<group>"; };
+		608A5B3A24DD4EE9007B375E /* OCPods3.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OCPods3.m; sourceTree = "<group>"; };
+		608A5B6824DD4FF2007B375E /* OCPodView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OCPodView.h; sourceTree = "<group>"; };
+		608A5B6924DD4FF2007B375E /* OCPodView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OCPodView.m; sourceTree = "<group>"; };
+		608A5BC324DD55D6007B375E /* SwiftPods2.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftPods2.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -40,6 +60,17 @@
 		60751EA124D8F94C003D9EA9 /* JJSPods */ = {
 			isa = PBXGroup;
 			children = (
+				608A5A7824DCF1B4007B375E /* SwiftPods.swift */,
+				608A5A7A24DCF1C2007B375E /* OCPods.h */,
+				608A5A7B24DCF1C2007B375E /* OCPods.m */,
+				608A5A7D24DD24BF007B375E /* OCPods2.h */,
+				608A5A7E24DD24BF007B375E /* OCPods2.m */,
+				608A5B3924DD4EE9007B375E /* OCPods3.h */,
+				608A5B3A24DD4EE9007B375E /* OCPods3.m */,
+				608A5B6824DD4FF2007B375E /* OCPodView.h */,
+				608A5B6924DD4FF2007B375E /* OCPodView.m */,
+				608A5BC324DD55D6007B375E /* SwiftPods2.swift */,
+				608A5A7724DCF1B4007B375E /* JJSPods-Bridging-Header.h */,
 			);
 			path = JJSPods;
 			sourceTree = "<group>";
@@ -76,6 +107,7 @@
 				TargetAttributes = {
 					60751E9E24D8F94C003D9EA9 = {
 						CreatedOnToolsVersion = 11.6;
+						LastSwiftMigration = 1160;
 					};
 				};
 			};
@@ -112,6 +144,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				608A5B6A24DD4FF2007B375E /* OCPodView.m in Sources */,
+				608A5A7F24DD24BF007B375E /* OCPods2.m in Sources */,
+				608A5A7924DCF1B4007B375E /* SwiftPods.swift in Sources */,
+				608A5A7C24DCF1C2007B375E /* OCPods.m in Sources */,
+				608A5BC424DD55D6007B375E /* SwiftPods2.swift in Sources */,
+				608A5B3B24DD4EE9007B375E /* OCPods3.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -232,6 +270,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = JJSPods/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -240,6 +279,9 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.claris.JJSPods;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "JJSPods/JJSPods-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -248,6 +290,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				INFOPLIST_FILE = JJSPods/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -256,6 +299,8 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.claris.JJSPods;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "JJSPods/JJSPods-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;

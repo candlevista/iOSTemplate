@@ -8,7 +8,7 @@ Pod::Spec.new do |s|
   s.summary      = "集成常用的分享方法." #简短介绍
   s.requires_arc = true    # 支持ARC吗
   s.platform     = :ios, '9.0' # 最低支持的平台
-  s.static_framework = true  # 是否使用静态库。如果podfile指明了use_frameworks!命令，但是pod仓库需要使用静态库则需要设置
+  #s.static_framework = true  # 是否使用静态库。如果podfile指明了use_frameworks!命令，但是pod仓库需要使用静态库则需要设置
   s.source_files = 'Resource/*.{h,m,swift}'  # 当前平级目录下的所有.m和.h文件
   s.resources    = "Resource/*.{xcassets,bundle,html,css,js,png,plist,wav,der,p12,sqlite,mp3,acc}" # 加上xcassets会无法编译
 end

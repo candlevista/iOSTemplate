@@ -7,6 +7,7 @@
 //
 
 import UIKit
+import JJSPods
 
 public class Test2Swift: UIView {
 
@@ -21,6 +22,9 @@ public class Test2Swift: UIView {
     
     public func testFun() {
         let kkk = "dadada"
+        let ddd = OCPods()
+        OCPods2.oc2fun()
+        
     }
     
     required init?(coder: NSCoder) {

@@ -1,4 +1,10 @@
 source 'https://github.com/CocoaPods/Specs.git'
+workspace 'iOSTemplate.xcworkspace'
+
+install! 'cocoapods',
+disable_input_output_paths: true,
+generate_multiple_pod_projects: true,
+incremental_installation: true
 
 platform :ios, '10.0'
 use_frameworks!
@@ -27,8 +33,8 @@ targetsArray.each do |t|
     pod 'IGListKit', '~> 4.0.0'
     pod 'SwiftyJSON', '~> 4.0'
     
+    pod 'JJSPods',    :path => './JJSPods',   :inhibit_warnings => false
     pod 'Test2',      :path => './Test2',     :inhibit_warnings => false
-    pod 'Resource',   :path => './Resource',  :inhibit_warnings => false
-    pod 'JJSPods',    :path => './JJSPods'
+    pod 'Resource',   :path => './Resource',  :inhibit_warnings => false    
   end
 end

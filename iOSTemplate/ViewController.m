@@ -9,6 +9,8 @@
 #import "ViewController.h"
 #import <iOSTemplate-Swift.h>
 #import <Test2/Test2-Swift.h>
+#import <JJSPods/OCPods.h>
+#import <JJSPods/OCPods2.h>
 
 @interface ViewController ()
 
@@ -25,6 +27,7 @@
     
     NSProgress *progress;
     [progress cancel];
+    [OCPods2 oc2fun];
 }
 
 - (IBAction)buttonAction:(id)sender {

@@ -7,6 +7,7 @@
 //
 
 #import "Test2CusViewController.h"
+#import <JJSPods/OCPods2.h>
 
 @interface Test2CusViewController ()
 
@@ -17,6 +18,7 @@
 - (void)viewDidLoad {
     [super viewDidLoad];
     // Do any additional setup after loading the view from its nib.
+    [OCPods2 oc2fun];
 }
 
 /*

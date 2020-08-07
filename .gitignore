@@ -3,3 +3,4 @@ Pods/
 xcuserdata/
 UserInterfaceState.xcuserstate
 fastlane/report.xml
+build/
