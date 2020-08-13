@@ -8,9 +8,9 @@
 
 #import "ViewController.h"
 #import <iOSTemplate-Swift.h>
-#import <Test2/Test2-Swift.h>
 #import <JJSPods/OCPods.h>
 #import <JJSPods/OCPods2.h>
+#import <iOSTemplate-Swift.h>
 
 @interface ViewController ()
 
@@ -20,14 +20,15 @@
 
 - (void)viewDidLoad {
     [super viewDidLoad];
-    Test2Swift *sw = [[Test2Swift alloc] initWithFrame:CGRectMake(100, 100, 100, 100)];
-    sw.backgroundColor = [UIColor redColor];
-    [sw testObjcFun];
-    [self.view addSubview:sw];
+//    Test2Swift *sw = [[Test2Swift alloc] initWithFrame:CGRectMake(100, 100, 100, 100)];
+//    sw.backgroundColor = [UIColor redColor];
+//    [sw testObjcFun];
+//    [self.view addSubview:sw];
     
     NSProgress *progress;
     [progress cancel];
     [OCPods2 oc2fun];
+    
 }
 
 - (IBAction)buttonAction:(id)sender {

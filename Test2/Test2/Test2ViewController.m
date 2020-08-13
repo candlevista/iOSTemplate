@@ -12,6 +12,7 @@
 #import <JJSPods/OCPods2.h>
 #import <JJSPods/OCPods3.h>
 #import <JJSPods/OCPodView.h>
+#import <Test2/Test2-Swift.h>
 
 @interface Test2ViewController ()
 
@@ -25,7 +26,8 @@
     [super viewDidLoad];
     self.lllll = [[UIView alloc] init];
     [OCPods2 oc2fun];
-    [[OCPods alloc] init];    
+    [[OCPods alloc] init];
+    [[[Test2Swift alloc] init] testObjcFun];
 }
 
 - (void)adddddddddd {

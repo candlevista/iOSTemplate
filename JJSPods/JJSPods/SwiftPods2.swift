@@ -9,5 +9,7 @@
 import Foundation
 
 open class SwiftPods2: NSObject {
-
+    func ddddddd() {
+        OCPods2.oc2fun()
+    }
 }

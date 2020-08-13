@@ -3,11 +3,11 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 51;
+	objectVersion = 50;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		336253BD30954491A21B2A26 /* Pods_iOSTemplate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 65AF3E2359203E9DEF315002 /* Pods_iOSTemplate.framework */; };
+		39BDE34D147E33DA8B41ED9A /* Pods_iOSTemplate.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B3F922CE3380AECF6E377D3A /* Pods_iOSTemplate.framework */; };
 		602B1BEC24BD5184008C0F3D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1BEB24BD5184008C0F3D /* AppDelegate.m */; };
 		602B1BEF24BD5184008C0F3D /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1BEE24BD5184008C0F3D /* SceneDelegate.m */; };
 		602B1BF224BD5184008C0F3D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 602B1BF124BD5184008C0F3D /* ViewController.m */; };
@@ -112,7 +112,8 @@
 		6076B87C24CE73AE002DB37C /* JJSSwiftUtil.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JJSSwiftUtil.swift; sourceTree = "<group>"; };
 		607895C724CAAB67007ED5E4 /* RootClass.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RootClass.swift; sourceTree = "<group>"; };
 		607895C824CAAB67007ED5E4 /* Phone.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Phone.swift; sourceTree = "<group>"; };
-		65AF3E2359203E9DEF315002 /* Pods_iOSTemplate.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_iOSTemplate.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		607B8D3224E4CA11006393FB /* libTest2.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libTest2.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3F922CE3380AECF6E377D3A /* Pods_iOSTemplate.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_iOSTemplate.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D075FD4A5894A7899712E454 /* Pods-iOSTemplate.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-iOSTemplate.debug.xcconfig"; path = "Target Support Files/Pods-iOSTemplate/Pods-iOSTemplate.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -121,7 +122,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				336253BD30954491A21B2A26 /* Pods_iOSTemplate.framework in Frameworks */,
+				39BDE34D147E33DA8B41ED9A /* Pods_iOSTemplate.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -334,7 +335,8 @@
 		AA32B7E58641A799049BCBBA /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				65AF3E2359203E9DEF315002 /* Pods_iOSTemplate.framework */,
+				607B8D3224E4CA11006393FB /* libTest2.a */,
+				B3F922CE3380AECF6E377D3A /* Pods_iOSTemplate.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -359,8 +361,8 @@
 				602B1BE324BD5183008C0F3D /* Sources */,
 				602B1BE424BD5183008C0F3D /* Frameworks */,
 				602B1BE524BD5183008C0F3D /* Resources */,
-				CC64C0D4050746DFACD8D932 /* [CP] Embed Pods Frameworks */,
 				85DD9C4221CE94464EDDA4FA /* [CP] Copy Pods Resources */,
+				A92A97FA405EB9CB7BB22030 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -455,7 +457,7 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		CC64C0D4050746DFACD8D932 /* [CP] Embed Pods Frameworks */ = {
+		A92A97FA405EB9CB7BB22030 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
