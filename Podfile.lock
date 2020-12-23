@@ -24,14 +24,17 @@ PODS:
   - ReactiveCocoa/UI (2.5):
     - ReactiveCocoa/Core
   - Resource (1.0.0)
-  - SDWebImage (5.8.0):
-    - SDWebImage/Core (= 5.8.0)
-  - SDWebImage/Core (5.8.0)
+  - SDWebImage (5.8.4):
+    - SDWebImage/Core (= 5.8.4)
+  - SDWebImage/Core (5.8.4)
   - SwiftyJSON (4.3.0)
   - Test2 (1.0.0):
     - JJSPods
     - Masonry
   - YBAttributeTextTapAction (3.0.3)
+  - Yoga (1.14.0)
+  - YogaKit (1.18.1):
+    - Yoga (~> 1.14)
   - YTKNetwork (3.0.0):
     - AFNetworking/NSURLSession (~> 4.0)
   - YYKit (1.0.9):
@@ -49,10 +52,11 @@ DEPENDENCIES:
   - MJRefresh
   - ReactiveCocoa (~> 2.5)
   - Resource (from `./Resource`)
-  - SDWebImage (~> 5.0)
+  - SDWebImage (~> 5.8.4)
   - SwiftyJSON (~> 4.0)
   - Test2 (from `./Test2`)
   - YBAttributeTextTapAction
+  - YogaKit
   - YTKNetwork
   - YYKit
 
@@ -62,6 +66,8 @@ SPEC REPOS:
     - iCarousel
     - SDWebImage
     - SwiftyJSON
+    - Yoga
+    - YogaKit
   trunk:
     - AFNetworking
     - IGListDiffKit
@@ -96,13 +102,15 @@ SPEC CHECKSUMS:
   MJRefresh: 53e3e3219f204425ee6d3e62e8733d3295944cd6
   ReactiveCocoa: e2db045570aa97c695e7aa97c2bcab222ae51f4a
   Resource: 609c7dbcfec46b835f358a40e29aac944083a25e
-  SDWebImage: 84000f962cbfa70c07f19d2234cbfcf5d779b5dc
+  SDWebImage: cf6922231e95550934da2ada0f20f2becf2ceba9
   SwiftyJSON: 6faa0040f8b59dead0ee07436cbf76b73c08fd08
   Test2: 8b0017f2130d447f3cf9d75f4919260aaa46673f
   YBAttributeTextTapAction: b7e61f0265b5673e7ce7bad7319e8eff9e209a2b
+  Yoga: cff67a400f6b74dc38eb0bad4f156673d9aa980c
+  YogaKit: f782866e155069a2cca2517aafea43200b01fd5a
   YTKNetwork: 0587ce85fda2e2c591405089cc9aaa61649aa5ed
   YYKit: 7cda43304a8dc3696c449041e2cb3107b4e236e7
 
-PODFILE CHECKSUM: 5409431ee0ed6dc1afa00b32bf99416c86fdb83a
+PODFILE CHECKSUM: 855900777eb61b680455ea945d2dd82d88021344
 
 COCOAPODS: 1.9.3

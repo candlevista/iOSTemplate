@@ -11,7 +11,7 @@
 @implementation OCPods2
 
 + (void)oc2fun {
-    
+    NSLog(@"[OCPods2 oc2fun]");
 }
 
 @end

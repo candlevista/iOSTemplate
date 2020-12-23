@@ -13,13 +13,19 @@ import SDWebImage
 import JJSPods
 
 class SecondViewController: TGBaseViewController {
+    
+    deinit {
+        print("SecondViewControllerdealloc")
+    }
 
     override func viewDidLoad() {
         super.viewDidLoad()
         
         view.backgroundColor = .white
         let sw = Test2Swift(frame: CGRect(x: 100, y: 100, width: 100, height: 100))
-        sw.testFun()
+        sw.testObjcFun {
+//            print(self.view ?? "")
+        }
         view.addSubview(sw)
         
         navigationBar.titleLabel.text = "2222222"
@@ -37,11 +43,8 @@ class SecondViewController: TGBaseViewController {
         
         JJSPrint("dddadadad")
         
-        let imv = UIImageView()
-        imv.sd_setImage(with: nil) { [unowned self] (image, error, cacheType, url)  in
-            
-        }
-        
+        let test = Test2View(frame: .init(x: 200, y: 100, width: 100, height: 100))
+        view.addSubview(test)
     }
 }
 

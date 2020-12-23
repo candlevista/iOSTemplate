@@ -1,14 +1,15 @@
 source 'https://github.com/CocoaPods/Specs.git'
 workspace 'iOSTemplate.xcworkspace'
 
-install! 'cocoapods',
-disable_input_output_paths: true,
-generate_multiple_pod_projects: true,
-incremental_installation: true
+#install! 'cocoapods',
+#disable_input_output_paths: true,
+#generate_multiple_pod_projects: true,
+#incremental_installation: true
 
 platform :ios, '10.0'
-use_frameworks!
+#use_frameworks!
 #use_modular_headers!
+use_frameworks! :linkage => :static
 inhibit_all_warnings!
 
 # ruby语法
@@ -27,10 +28,10 @@ targetsArray.each do |t|
     pod 'YBAttributeTextTapAction'
     pod 'ReactiveCocoa', '~> 2.5'
     pod 'iCarousel'
-    pod 'SDWebImage', '~> 5.0'
+    pod 'SDWebImage', '~> 5.8.4'
     # pod 'EasyReact'
     # pod 'Yoga'
-    # pod 'YogaKit'
+     pod 'YogaKit'
     pod 'IGListKit', '~> 4.0.0'
     pod 'SwiftyJSON', '~> 4.0'
     

@@ -9,14 +9,16 @@
 import UIKit
 
 public class Test2Swift: UIView {
+    
+    var callBack: (()->())?
 
     public override init(frame: CGRect) {
         super.init(frame: frame)
         backgroundColor = .yellow
     }
     
-    @objc public func testObjcFun() {
-        
+    @objc public func testObjcFun(callback: @escaping ()->()) {
+        callBack = callback
     }
     
     public func testFun() {

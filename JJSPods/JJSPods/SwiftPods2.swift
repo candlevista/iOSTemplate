@@ -8,8 +8,12 @@
 
 import Foundation
 
-open class SwiftPods2: NSObject {
-    func ddddddd() {
+@objc open class SwiftPods2: NSObject {
+    @objc public func protocoljfhfref() {
+        print("protocoljfhfref")
+    }
+    
+    @objc open func ddddddd() {
         OCPods2.oc2fun()
     }
 }

@@ -10,7 +10,14 @@
 
 NS_ASSUME_NONNULL_BEGIN
 
-@interface Test2CusView : UIView
+@protocol ClassMettttt <NSObject>
+
+@required
++ (void)classrekfjkernfkerferg;
+
+@end
+
+@interface Test2CusView : UIView <ClassMettttt>
 
 @end
 

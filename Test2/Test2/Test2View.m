@@ -7,12 +7,19 @@
 //
 
 #import "Test2View.h"
+#import <Masonry/Masonry.h>
+#import <JJSPods/Define.h>
 
 @implementation Test2View
 
 - (instancetype)initWithFrame:(CGRect)frame {
     if (self = [super initWithFrame:frame]) {
         self.backgroundColor = [UIColor redColor];
+        UIImageView *imgV = [[UIImageView alloc] initWithImage:[UIImage imageNamed:@"live_house"]];
+        [self addSubview:imgV];
+        [imgV mas_makeConstraints:^(MASConstraintMaker *make) {
+            make.edges.equalTo(self);
+        }];
     }
     return self;
 }

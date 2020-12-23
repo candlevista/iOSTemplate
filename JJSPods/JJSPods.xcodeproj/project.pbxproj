@@ -7,8 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		607B8E0E24E50844006393FB /* libWeChatSDK.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 607B8E0B24E50844006393FB /* libWeChatSDK.a */; };
-		607B8E0F24E50844006393FB /* TencentOpenAPI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 607B8E0D24E50844006393FB /* TencentOpenAPI.framework */; };
 		608A5A7924DCF1B4007B375E /* SwiftPods.swift in Sources */ = {isa = PBXBuildFile; fileRef = 608A5A7824DCF1B4007B375E /* SwiftPods.swift */; };
 		608A5A7C24DCF1C2007B375E /* OCPods.m in Sources */ = {isa = PBXBuildFile; fileRef = 608A5A7B24DCF1C2007B375E /* OCPods.m */; };
 		608A5A7F24DD24BF007B375E /* OCPods2.m in Sources */ = {isa = PBXBuildFile; fileRef = 608A5A7E24DD24BF007B375E /* OCPods2.m */; };
@@ -18,13 +16,10 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		603D950C24E69BA400212854 /* Define.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Define.h; sourceTree = "<group>"; };
 		60751E9F24D8F94C003D9EA9 /* JJSPods.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JJSPods.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		60758F6024EFB02C000056E9 /* OCProtocol.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OCProtocol.h; sourceTree = "<group>"; };
 		6076778524E3980E001676AC /* JJSPods-Bridging-Header.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "JJSPods-Bridging-Header.h"; sourceTree = "<group>"; };
-		607B8E0824E50844006393FB /* WXApi.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WXApi.h; sourceTree = "<group>"; };
-		607B8E0924E50844006393FB /* WXApiObject.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WXApiObject.h; sourceTree = "<group>"; };
-		607B8E0A24E50844006393FB /* WechatAuthSDK.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = WechatAuthSDK.h; sourceTree = "<group>"; };
-		607B8E0B24E50844006393FB /* libWeChatSDK.a */ = {isa = PBXFileReference; lastKnownFileType = archive.ar; path = libWeChatSDK.a; sourceTree = "<group>"; };
-		607B8E0D24E50844006393FB /* TencentOpenAPI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = TencentOpenAPI.framework; sourceTree = "<group>"; };
 		608A5A7824DCF1B4007B375E /* SwiftPods.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftPods.swift; sourceTree = "<group>"; };
 		608A5A7A24DCF1C2007B375E /* OCPods.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OCPods.h; sourceTree = "<group>"; };
 		608A5A7B24DCF1C2007B375E /* OCPods.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = OCPods.m; sourceTree = "<group>"; };
@@ -42,8 +37,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				607B8E0E24E50844006393FB /* libWeChatSDK.a in Frameworks */,
-				607B8E0F24E50844006393FB /* TencentOpenAPI.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -69,7 +62,6 @@
 		60751EA124D8F94C003D9EA9 /* JJSPods */ = {
 			isa = PBXGroup;
 			children = (
-				607B8E0624E50844006393FB /* Share */,
 				608A5A7824DCF1B4007B375E /* SwiftPods.swift */,
 				608A5A7A24DCF1C2007B375E /* OCPods.h */,
 				608A5A7B24DCF1C2007B375E /* OCPods.m */,
@@ -80,37 +72,11 @@
 				608A5B3A24DD4EE9007B375E /* OCPods3.m */,
 				608A5B6824DD4FF2007B375E /* OCPodView.h */,
 				608A5B6924DD4FF2007B375E /* OCPodView.m */,
+				60758F6024EFB02C000056E9 /* OCProtocol.h */,
 				608A5BC324DD55D6007B375E /* SwiftPods2.swift */,
+				603D950C24E69BA400212854 /* Define.h */,
 			);
 			path = JJSPods;
-			sourceTree = "<group>";
-		};
-		607B8E0624E50844006393FB /* Share */ = {
-			isa = PBXGroup;
-			children = (
-				607B8E0724E50844006393FB /* weChatSDK */,
-				607B8E0C24E50844006393FB /* tencentSDK */,
-			);
-			path = Share;
-			sourceTree = "<group>";
-		};
-		607B8E0724E50844006393FB /* weChatSDK */ = {
-			isa = PBXGroup;
-			children = (
-				607B8E0824E50844006393FB /* WXApi.h */,
-				607B8E0924E50844006393FB /* WXApiObject.h */,
-				607B8E0A24E50844006393FB /* WechatAuthSDK.h */,
-				607B8E0B24E50844006393FB /* libWeChatSDK.a */,
-			);
-			path = weChatSDK;
-			sourceTree = "<group>";
-		};
-		607B8E0C24E50844006393FB /* tencentSDK */ = {
-			isa = PBXGroup;
-			children = (
-				607B8E0D24E50844006393FB /* TencentOpenAPI.framework */,
-			);
-			path = tencentSDK;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
