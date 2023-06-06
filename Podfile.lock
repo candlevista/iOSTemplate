@@ -6,6 +6,19 @@ PODS:
   - AFNetworking/Reachability (4.0.1)
   - AFNetworking/Security (4.0.1)
   - AFNetworking/Serialization (4.0.1)
+  - BaiduMapKit (6.5.5):
+    - BaiduMapKit/Base (= 6.5.5)
+    - BaiduMapKit/Map (= 6.5.5)
+    - BaiduMapKit/Search (= 6.5.5)
+    - BaiduMapKit/Utils (= 6.5.5)
+  - BaiduMapKit/Base (6.5.5)
+  - BaiduMapKit/Map (6.5.5):
+    - BaiduMapKit/Base
+  - BaiduMapKit/Search (6.5.5):
+    - BaiduMapKit/Base
+  - BaiduMapKit/Utils (6.5.5):
+    - BaiduMapKit/Base
+  - BMKLocationKit (2.0.6)
   - DZNEmptyDataSet (1.8.1)
   - iCarousel (1.8.3)
   - IGListDiffKit (4.0.0)
@@ -42,6 +55,8 @@ PODS:
   - YYKit/no-arc (1.0.9)
 
 DEPENDENCIES:
+  - BaiduMapKit (= 6.5.5)
+  - BMKLocationKit
   - DZNEmptyDataSet
   - iCarousel
   - IGListKit (~> 4.0.0)
@@ -62,6 +77,8 @@ DEPENDENCIES:
 
 SPEC REPOS:
   https://github.com/CocoaPods/Specs.git:
+    - BaiduMapKit
+    - BMKLocationKit
     - DZNEmptyDataSet
     - iCarousel
     - SDWebImage
@@ -90,7 +107,9 @@ EXTERNAL SOURCES:
     :path: "./Test2"
 
 SPEC CHECKSUMS:
-  AFNetworking: 7864c38297c79aaca1500c33288e429c3451fdce
+  AFNetworking: 3bd23d814e976cd148d7d44c3ab78017b744cd58
+  BaiduMapKit: 3b79c1d77521fddfebfd62a5ab4663740bee5784
+  BMKLocationKit: 058df3f51b379be4b2865ee19bfb58c32398dc8a
   DZNEmptyDataSet: 9525833b9e68ac21c30253e1d3d7076cc828eaa7
   iCarousel: d782f635afac190c49bb8ee455882284cff8b85f
   IGListDiffKit: 665d6cf43ce726e676013db9c7d6c4294259b6b2
@@ -111,6 +130,6 @@ SPEC CHECKSUMS:
   YTKNetwork: 0587ce85fda2e2c591405089cc9aaa61649aa5ed
   YYKit: 7cda43304a8dc3696c449041e2cb3107b4e236e7
 
-PODFILE CHECKSUM: 855900777eb61b680455ea945d2dd82d88021344
+PODFILE CHECKSUM: 452db1d24f59380bfa23f442025b62c76ce3010e
 
-COCOAPODS: 1.9.3
+COCOAPODS: 1.12.1

@@ -7,8 +7,10 @@
 //
 
 #import "AppDelegate.h"
+#import <BMKLocationkit/BMKLocationComponent.h>
+#import <BaiduMapAPI_Base/BMKMapManager.h>
 
-@interface AppDelegate ()
+@interface AppDelegate ()<BMKLocationAuthDelegate, BMKGeneralDelegate>
 
 @end
 
@@ -16,10 +18,43 @@
 
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-    // Override point for customization after application launch.
+    // 初始化定位SDK
+    [[BMKLocationAuth sharedInstance] checkPermisionWithKey:@"51TPY14y0cQAiuNFYCHYyDO7z6bVblNm" authDelegate:self];
+    [[BMKMapManager sharedInstance] start:@"51TPY14y0cQAiuNFYCHYyDO7z6bVblNm" generalDelegate:self];
+    
+    // 定位SDK隐私权限授权
+    [[BMKLocationAuth sharedInstance] setAgreePrivacy:YES];
+    // 地图SDK隐私权限授权
+    [BMKMapManager setAgreePrivacy:YES];
+    
     return YES;
 }
 
+/**
+ 联网结果回调
+
+ @param iError 联网结果错误码信息，0代表联网成功
+ */
+- (void)onGetNetworkState:(int)iError {
+    if (0 == iError) {
+        NSLog(@"联网成功");
+    } else {
+        NSLog(@"联网失败：%d", iError);
+    }
+}
+
+/**
+ 鉴权结果回调
+
+ @param iError 鉴权结果错误码信息，0代表鉴权成功
+ */
+- (void)onGetPermissionState:(int)iError {
+    if (0 == iError) {
+        NSLog(@"授权成功");
+    } else {
+        NSLog(@"授权失败：%d", iError);
+    }
+}
 
 #pragma mark - UISceneSession lifecycle
 

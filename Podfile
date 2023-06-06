@@ -10,7 +10,7 @@ platform :ios, '10.0'
 #use_frameworks!
 #use_modular_headers!
 use_frameworks! :linkage => :static
-inhibit_all_warnings!
+install! 'cocoapods', :disable_input_output_paths => true
 
 # ruby语法
 # target数组 如果有新的target直接加入该数组
@@ -34,6 +34,8 @@ targetsArray.each do |t|
      pod 'YogaKit'
     pod 'IGListKit', '~> 4.0.0'
     pod 'SwiftyJSON', '~> 4.0'
+    pod 'BaiduMapKit', '6.5.5'
+    pod 'BMKLocationKit', '2.0.6'
     
     pod 'JJSPods',    :path => './JJSPods',   :inhibit_warnings => false
     pod 'Test2',      :path => './Test2',     :inhibit_warnings => false

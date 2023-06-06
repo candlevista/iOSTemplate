@@ -14,8 +14,9 @@
 #import <Test2/Test2-Swift.h>
 #import <JJSPods/OCProtocol.h>
 #import <YogaKit/UIView+Yoga.h>
+#import <BaiduMapAPI_Map/BMKMapView.h>
 
-@interface ViewController ()
+@interface ViewController () <BMKMapViewDelegate>
 
 @end
 
@@ -35,6 +36,10 @@
     Class def = NSClassFromString(@"JJSPods.SwiftPods2");
     id <OCProtocol>obj = [[def alloc] init];
     [obj protocoljfhfref];
+    
+    BMKMapView *map = [[BMKMapView alloc] initWithFrame:CGRectMake(0, 200, 375, 200)];
+    map.delegate = self;
+    [self.view addSubview:map];
 }
 
 - (IBAction)buttonAction:(id)sender {
